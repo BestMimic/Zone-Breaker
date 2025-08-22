@@ -1,0 +1,1666 @@
+﻿Log file open, 04/02/22 08:32:46
+LogWindows: Failed to load 'aqProf.dll' (GetLastError=126)
+LogWindows: File 'aqProf.dll' does not exist
+LogWindows: Failed to load 'VtuneApi.dll' (GetLastError=126)
+LogWindows: File 'VtuneApi.dll' does not exist
+LogWindows: Failed to load 'VtuneApi32e.dll' (GetLastError=126)
+LogWindows: File 'VtuneApi32e.dll' does not exist
+LogConsoleResponse: Display: Failed to find resolution value strings in scalability ini. Falling back to default.
+LogConsoleResponse: Display: Failed to find resolution value strings in scalability ini. Falling back to default.
+LogInit: Display: Running engine for game: MyProject
+LogPlatformFile: Not using cached read wrapper
+LogTaskGraph: Started task graph with 5 named threads and 14 total threads with 3 sets of task threads.
+LogStats: Stats thread started at 4.414788
+LogICUInternationalization: ICU TimeZone Detection - Raw Offset: -6:00, Platform Override: ''
+LogInit: Display: Loading text-based GConfig....
+LogPluginManager: Mounting plugin MeshPainting
+LogPluginManager: Mounting plugin XGEController
+LogPluginManager: Mounting plugin Paper2D
+LogPluginManager: Mounting plugin EnvironmentQueryEditor
+LogPluginManager: Mounting plugin LightPropagationVolume
+LogPluginManager: Mounting plugin AISupport
+LogPluginManager: Mounting plugin LiveLink
+LogPluginManager: Mounting plugin CameraShakePreviewer
+LogPluginManager: Mounting plugin GameplayCameras
+LogPluginManager: Mounting plugin OodleData
+LogPluginManager: Mounting plugin OodleNetwork
+LogPluginManager: Mounting plugin AssetManagerEditor
+LogPluginManager: Mounting plugin CryptoKeys
+LogPluginManager: Mounting plugin CurveEditorTools
+LogPluginManager: Mounting plugin DataValidation
+LogPluginManager: Mounting plugin FacialAnimation
+LogPluginManager: Mounting plugin GameplayTagsEditor
+LogPluginManager: Mounting plugin MacGraphicsSwitching
+LogPluginManager: Mounting plugin GeometryMode
+LogPluginManager: Mounting plugin MaterialAnalyzer
+LogPluginManager: Mounting plugin MobileLauncherProfileWizard
+LogPluginManager: Mounting plugin PluginBrowser
+LogPluginManager: Mounting plugin SpeedTreeImporter
+LogPluginManager: Mounting plugin AnimationSharing
+LogPluginManager: Mounting plugin CLionSourceCodeAccess
+LogPluginManager: Mounting plugin CodeLiteSourceCodeAccess
+LogPluginManager: Mounting plugin GitSourceControl
+LogPluginManager: Mounting plugin NullSourceCodeAccess
+LogPluginManager: Mounting plugin KDevelopSourceCodeAccess
+LogPluginManager: Mounting plugin PerforceSourceControl
+LogPluginManager: Mounting plugin PixWinPlugin
+LogPluginManager: Mounting plugin PlasticSourceControl
+LogPluginManager: Mounting plugin PropertyAccessNode
+LogPluginManager: Mounting plugin PluginUtils
+LogPluginManager: Mounting plugin RiderSourceCodeAccess
+LogPluginManager: Mounting plugin SubversionSourceControl
+LogPluginManager: Mounting plugin TextureFormatOodle
+LogPluginManager: Mounting plugin UObjectPlugin
+LogPluginManager: Mounting plugin VisualStudioCodeSourceCodeAccess
+LogPluginManager: Mounting plugin VisualStudioSourceCodeAccess
+LogPluginManager: Mounting plugin XCodeSourceCodeAccess
+LogPluginManager: Mounting plugin DatasmithContent
+LogPluginManager: Mounting plugin VariantManagerContent
+LogPluginManager: Mounting plugin Niagara
+LogPluginManager: Mounting plugin AlembicImporter
+LogPluginManager: Mounting plugin AutomationUtils
+LogPluginManager: Mounting plugin BackChannel
+LogPluginManager: Mounting plugin ChaosCloth
+LogPluginManager: Mounting plugin ChaosClothEditor
+LogPluginManager: Mounting plugin ChaosEditor
+LogPluginManager: Mounting plugin ChaosNiagara
+LogPluginManager: Mounting plugin ChaosSolverPlugin
+LogPluginManager: Mounting plugin CharacterAI
+LogPluginManager: Mounting plugin GeometryCache
+LogPluginManager: Mounting plugin GeometryCollectionPlugin
+LogPluginManager: Mounting plugin GeometryProcessing
+LogPluginManager: Mounting plugin LuminPlatformFeatures
+LogPluginManager: Mounting plugin MagicLeap
+LogPluginManager: Mounting plugin MagicLeapLightEstimation
+LogPluginManager: Mounting plugin MagicLeapMedia
+LogPluginManager: Mounting plugin MotoSynth
+LogPluginManager: Mounting plugin OpenImageDenoise
+LogPluginManager: Mounting plugin MagicLeapPassableWorld
+LogPluginManager: Mounting plugin PlanarCut
+LogPluginManager: Mounting plugin PlatformCrypto
+LogPluginManager: Mounting plugin ProxyLODPlugin
+LogPluginManager: Mounting plugin PythonScriptPlugin
+LogPluginManager: Mounting plugin MLSDK
+LogPluginManager: Mounting plugin SkeletalReduction
+LogPluginManager: Mounting plugin AndroidMedia
+LogPluginManager: Mounting plugin AvfMedia
+LogPluginManager: Mounting plugin ImgMedia
+LogPluginManager: Mounting plugin MediaCompositing
+LogPluginManager: Mounting plugin MediaPlayerEditor
+LogPluginManager: Mounting plugin WebMMedia
+LogPluginManager: Mounting plugin WmfMedia
+LogPluginManager: Mounting plugin TcpMessaging
+LogPluginManager: Mounting plugin UdpMessaging
+LogPluginManager: Mounting plugin ActorSequence
+LogPluginManager: Mounting plugin LevelSequenceEditor
+LogPluginManager: Mounting plugin MatineeToLevelSequence
+LogPluginManager: Mounting plugin TemplateSequence
+LogPluginManager: Mounting plugin OnlineSubsystem
+LogPluginManager: Mounting plugin OnlineSubsystemNull
+LogPluginManager: Mounting plugin OnlineSubsystemUtils
+LogPluginManager: Mounting plugin LauncherChunkInstaller
+LogPluginManager: Mounting plugin ActorLayerUtilities
+LogPluginManager: Mounting plugin AndroidDeviceProfileSelector
+LogPluginManager: Mounting plugin AndroidMoviePlayer
+LogPluginManager: Mounting plugin AndroidPermission
+LogPluginManager: Mounting plugin AppleImageUtils
+LogPluginManager: Mounting plugin AppleMoviePlayer
+LogPluginManager: Mounting plugin ArchVisCharacter
+LogPluginManager: Mounting plugin AssetTags
+LogPluginManager: Mounting plugin AudioCapture
+LogPluginManager: Mounting plugin AudioSynesthesia
+LogPluginManager: Mounting plugin CableComponent
+LogPluginManager: Mounting plugin ChunkDownloader
+LogPluginManager: Mounting plugin CustomMeshComponent
+LogPluginManager: Mounting plugin DataRegistry
+LogPluginManager: Mounting plugin EditableMesh
+LogPluginManager: Mounting plugin ExampleDeviceProfileSelector
+LogPluginManager: Mounting plugin GameplayAbilities
+LogPluginManager: Mounting plugin GoogleCloudMessaging
+LogPluginManager: Mounting plugin GooglePAD
+LogPluginManager: Mounting plugin IOSDeviceProfileSelector
+LogPluginManager: Mounting plugin LinuxDeviceProfileSelector
+LogPluginManager: Mounting plugin LocationServicesBPLibrary
+LogPluginManager: Mounting plugin MobilePatchingUtils
+LogPluginManager: Mounting plugin OpenXR
+LogPluginManager: Mounting plugin OpenXREyeTracker
+LogPluginManager: Mounting plugin OpenXRHandTracking
+LogPluginManager: Mounting plugin PhysXVehicles
+LogPluginManager: Mounting plugin PostSplashScreen
+LogPluginManager: Mounting plugin ProceduralMeshComponent
+LogPluginManager: Mounting plugin PropertyAccessEditor
+LogPluginManager: Mounting plugin RuntimePhysXCooking
+LogPluginManager: Mounting plugin SignificanceManager
+LogPluginManager: Mounting plugin SoundFields
+LogPluginManager: Mounting plugin Synthesis
+LogPluginManager: Mounting plugin WebMMoviePlayer
+LogPluginManager: Mounting plugin WindowsMoviePlayer
+LogPluginManager: Mounting plugin ScreenshotTools
+LogPluginManager: Mounting plugin Takes
+LogPluginManager: Mounting plugin ContentBrowserAssetDataSource
+LogPluginManager: Mounting plugin ContentBrowserClassDataSource
+LogPluginManager: Mounting plugin ContentBrowserFileDataSource
+LogPluginManager: Mounting plugin OnlineSubsystemGooglePlay
+LogPluginManager: Mounting plugin OnlineSubsystemIOS
+LogPluginManager: Mounting plugin OculusVR
+LogPluginManager: Mounting plugin SteamVR
+PixWinPlugin: PIX capture plugin failed to initialize! Check that the process is launched from PIX.
+LogInit: Using libcurl 7.55.1-DEV
+LogInit:  - built for x86_64-pc-win32
+LogInit:  - supports SSL with OpenSSL/1.1.1
+LogInit:  - supports HTTP deflate (compression) using libz 1.2.8
+LogInit:  - other features:
+LogInit:      CURL_VERSION_SSL
+LogInit:      CURL_VERSION_LIBZ
+LogInit:      CURL_VERSION_IPV6
+LogInit:      CURL_VERSION_ASYNCHDNS
+LogInit:      CURL_VERSION_LARGEFILE
+LogInit:      CURL_VERSION_IDN
+LogInit:  CurlRequestOptions (configurable via config and command line):
+LogInit:  - bVerifyPeer = true  - Libcurl will verify peer certificate
+LogInit:  - bUseHttpProxy = false  - Libcurl will NOT use HTTP proxy
+LogInit:  - bDontReuseConnections = false  - Libcurl will reuse connections
+LogInit:  - MaxHostConnections = 16  - Libcurl will limit the number of connections to a host
+LogInit:  - LocalHostAddr = Default
+LogInit:  - BufferSize = 65536
+LogOnline: OSS: Creating online subsystem instance for: NULL
+LogInit: WinSock: version 1.1 (2.2), MaxSocks=32767, MaxUdp=65467
+LogOnline: OSS: TryLoadSubsystemAndSetDefault: Loaded subsystem for module [NULL]
+LogOculusPluginWrapper: OculusPlugin initialized successfully
+LogHMD: Failed initializing OVRPlugin 1.59.0
+LogInit: Build: ++UE4+Release-4.27-CL-18319896
+LogInit: Engine Version: 4.27.2-18319896+++UE4+Release-4.27
+LogInit: Compatible Engine Version: 4.27.0-17155196+++UE4+Release-4.27
+LogInit: Net CL: 17155196
+LogInit: OS: Windows 10 (Release 2009) (), CPU: Intel(R) Core(TM) i5-4690K CPU @ 3.50GHz, GPU: NVIDIA GeForce GTX 960
+LogInit: Compiled (64-bit): Nov 30 2021 07:12:08
+LogInit: Compiled with Visual C++: 19.24.28315.00
+LogInit: Build Configuration: Development
+LogInit: Branch Name: ++UE4+Release-4.27
+LogInit: Command Line: 
+LogInit: Base Directory: C:/Program Files/Epic Games/UE_4.27/Engine/Binaries/Win64/
+LogInit: Allocator: TBB
+LogInit: Installed Engine Build: 1
+LogDevObjectVersion: Number of dev versions registered: 29
+LogDevObjectVersion:   Dev-Blueprints (B0D832E4-1F89-4F0D-ACCF-7EB736FD4AA2): 10
+LogDevObjectVersion:   Dev-Build (E1C64328-A22C-4D53-A36C-8E866417BD8C): 0
+LogDevObjectVersion:   Dev-Core (375EC13C-06E4-48FB-B500-84F0262A717E): 4
+LogDevObjectVersion:   Dev-Editor (E4B068ED-F494-42E9-A231-DA0B2E46BB41): 40
+LogDevObjectVersion:   Dev-Framework (CFFC743F-43B0-4480-9391-14DF171D2073): 37
+LogDevObjectVersion:   Dev-Mobile (B02B49B5-BB20-44E9-A304-32B752E40360): 3
+LogDevObjectVersion:   Dev-Networking (A4E4105C-59A1-49B5-A7C5-40C4547EDFEE): 0
+LogDevObjectVersion:   Dev-Online (39C831C9-5AE6-47DC-9A44-9C173E1C8E7C): 0
+LogDevObjectVersion:   Dev-Physics (78F01B33-EBEA-4F98-B9B4-84EACCB95AA2): 14
+LogDevObjectVersion:   Dev-Platform (6631380F-2D4D-43E0-8009-CF276956A95A): 0
+LogDevObjectVersion:   Dev-Rendering (12F88B9F-8875-4AFC-A67C-D90C383ABD29): 45
+LogDevObjectVersion:   Dev-Sequencer (7B5AE74C-D270-4C10-A958-57980B212A5A): 13
+LogDevObjectVersion:   Dev-VR (D7296918-1DD6-4BDD-9DE2-64A83CC13884): 3
+LogDevObjectVersion:   Dev-LoadTimes (C2A15278-BFE7-4AFE-6C17-90FF531DF755): 1
+LogDevObjectVersion:   Private-Geometry (6EACA3D4-40EC-4CC1-B786-8BED09428FC5): 3
+LogDevObjectVersion:   Dev-AnimPhys (29E575DD-E0A3-4627-9D10-D276232CDCEA): 17
+LogDevObjectVersion:   Dev-Anim (AF43A65D-7FD3-4947-9873-3E8ED9C1BB05): 15
+LogDevObjectVersion:   Dev-ReflectionCapture (6B266CEC-1EC7-4B8F-A30B-E4D90942FC07): 1
+LogDevObjectVersion:   Dev-Automation (0DF73D61-A23F-47EA-B727-89E90C41499A): 1
+LogDevObjectVersion:   FortniteMain (601D1886-AC64-4F84-AA16-D3DE0DEAC7D6): 47
+LogDevObjectVersion:   FortniteRelease (E7086368-6B23-4C58-8439-1B7016265E91): 1
+LogDevObjectVersion:   Dev-Enterprise (9DFFBCD6-494F-0158-E221-12823C92A888): 10
+LogDevObjectVersion:   Dev-Niagara (F2AED0AC-9AFE-416F-8664-AA7FFA26D6FC): 1
+LogDevObjectVersion:   Dev-Destruction (174F1F0B-B4C6-45A5-B13F-2EE8D0FB917D): 10
+LogDevObjectVersion:   Dev-Physics-Ext (35F94A83-E258-406C-A318-09F59610247C): 41
+LogDevObjectVersion:   Dev-PhysicsMaterial-Chaos (B68FC16E-8B1B-42E2-B453-215C058844FE): 1
+LogDevObjectVersion:   Dev-CineCamera (B2E18506-4273-CFC2-A54E-F4BB758BBA07): 1
+LogDevObjectVersion:   Dev-VirtualProduction (64F58936-FD1B-42BA-BA96-7289D5D0FA4E): 1
+LogDevObjectVersion:   Dev-MediaFramework (6F0ED827-A609-4895-9C91-998D90180EA4): 2
+LogInit: Presizing for max 25165824 objects, including 0 objects not considered by GC, pre-allocating 0 bytes for permanent pool.
+LogConfig: Applying CVar settings from Section [/Script/Engine.StreamingSettings] File [C:/Users/natha/Documents/Unreal Projects/MyProject/Saved/Config/Windows/Engine.ini]
+LogConfig: Setting CVar [[s.MinBulkDataSizeForAsyncLoading:131072]]
+LogConfig: Setting CVar [[s.AsyncLoadingThreadEnabled:0]]
+LogConfig: Setting CVar [[s.EventDrivenLoaderEnabled:1]]
+LogConfig: Setting CVar [[s.WarnIfTimeLimitExceeded:0]]
+LogConfig: Setting CVar [[s.TimeLimitExceededMultiplier:1.5]]
+LogConfig: Setting CVar [[s.TimeLimitExceededMinTime:0.005]]
+LogConfig: Setting CVar [[s.UseBackgroundLevelStreaming:1]]
+LogConfig: Setting CVar [[s.PriorityAsyncLoadingExtraTime:15.0]]
+LogConfig: Setting CVar [[s.LevelStreamingActorsUpdateTimeLimit:5.0]]
+LogConfig: Setting CVar [[s.PriorityLevelStreamingActorsUpdateExtraTime:5.0]]
+LogConfig: Setting CVar [[s.LevelStreamingComponentsRegistrationGranularity:10]]
+LogConfig: Setting CVar [[s.UnregisterComponentsTimeLimit:1.0]]
+LogConfig: Setting CVar [[s.LevelStreamingComponentsUnregistrationGranularity:5]]
+LogConfig: Setting CVar [[s.FlushStreamingOnExit:1]]
+LogInit: Object subsystem initialized
+LogConfig: Setting CVar [[con.DebugEarlyDefault:1]]
+LogConfig: Setting CVar [[r.setres:1280x720]]
+[2022.04.02-13.32.54:219][  0]LogConfig: Setting CVar [[r.VSync:0]]
+[2022.04.02-13.32.54:219][  0]LogConfig: Setting CVar [[r.RHICmdBypass:0]]
+[2022.04.02-13.32.54:219][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.RendererSettings] File [C:/Users/natha/Documents/Unreal Projects/MyProject/Saved/Config/Windows/Engine.ini]
+[2022.04.02-13.32.54:219][  0]LogConfig: Setting CVar [[r.GPUCrashDebugging:0]]
+[2022.04.02-13.32.54:219][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.RendererOverrideSettings] File [C:/Users/natha/Documents/Unreal Projects/MyProject/Saved/Config/Windows/Engine.ini]
+[2022.04.02-13.32.54:219][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.StreamingSettings] File [C:/Users/natha/Documents/Unreal Projects/MyProject/Saved/Config/Windows/Engine.ini]
+[2022.04.02-13.32.54:219][  0]LogConfig: Setting CVar [[s.MinBulkDataSizeForAsyncLoading:131072]]
+[2022.04.02-13.32.54:219][  0]LogConfig: Setting CVar [[s.AsyncLoadingThreadEnabled:0]]
+[2022.04.02-13.32.54:219][  0]LogConfig: Setting CVar [[s.EventDrivenLoaderEnabled:1]]
+[2022.04.02-13.32.54:219][  0]LogConfig: Setting CVar [[s.WarnIfTimeLimitExceeded:0]]
+[2022.04.02-13.32.54:219][  0]LogConfig: Setting CVar [[s.TimeLimitExceededMultiplier:1.5]]
+[2022.04.02-13.32.54:219][  0]LogConfig: Setting CVar [[s.TimeLimitExceededMinTime:0.005]]
+[2022.04.02-13.32.54:219][  0]LogConfig: Setting CVar [[s.UseBackgroundLevelStreaming:1]]
+[2022.04.02-13.32.54:219][  0]LogConfig: Setting CVar [[s.PriorityAsyncLoadingExtraTime:15.0]]
+[2022.04.02-13.32.54:219][  0]LogConfig: Setting CVar [[s.LevelStreamingActorsUpdateTimeLimit:5.0]]
+[2022.04.02-13.32.54:219][  0]LogConfig: Setting CVar [[s.PriorityLevelStreamingActorsUpdateExtraTime:5.0]]
+[2022.04.02-13.32.54:219][  0]LogConfig: Setting CVar [[s.LevelStreamingComponentsRegistrationGranularity:10]]
+[2022.04.02-13.32.54:219][  0]LogConfig: Setting CVar [[s.UnregisterComponentsTimeLimit:1.0]]
+[2022.04.02-13.32.54:219][  0]LogConfig: Setting CVar [[s.LevelStreamingComponentsUnregistrationGranularity:5]]
+[2022.04.02-13.32.54:219][  0]LogConfig: Setting CVar [[s.FlushStreamingOnExit:1]]
+[2022.04.02-13.32.54:219][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.GarbageCollectionSettings] File [C:/Users/natha/Documents/Unreal Projects/MyProject/Saved/Config/Windows/Engine.ini]
+[2022.04.02-13.32.54:219][  0]LogConfig: Setting CVar [[gc.MaxObjectsNotConsideredByGC:1]]
+[2022.04.02-13.32.54:219][  0]LogConfig: Setting CVar [[gc.SizeOfPermanentObjectPool:0]]
+[2022.04.02-13.32.54:219][  0]LogConfig: Setting CVar [[gc.FlushStreamingOnGC:0]]
+[2022.04.02-13.32.54:220][  0]LogConfig: Setting CVar [[gc.NumRetriesBeforeForcingGC:10]]
+[2022.04.02-13.32.54:220][  0]LogConfig: Setting CVar [[gc.AllowParallelGC:1]]
+[2022.04.02-13.32.54:220][  0]LogConfig: Setting CVar [[gc.TimeBetweenPurgingPendingKillObjects:61.1]]
+[2022.04.02-13.32.54:220][  0]LogConfig: Setting CVar [[gc.MaxObjectsInEditor:25165824]]
+[2022.04.02-13.32.54:220][  0]LogConfig: Setting CVar [[gc.IncrementalBeginDestroyEnabled:1]]
+[2022.04.02-13.32.54:220][  0]LogConfig: Setting CVar [[gc.CreateGCClusters:1]]
+[2022.04.02-13.32.54:220][  0]LogConfig: Setting CVar [[gc.MinGCClusterSize:5]]
+[2022.04.02-13.32.54:220][  0]LogConfig: Setting CVar [[gc.ActorClusteringEnabled:0]]
+[2022.04.02-13.32.54:220][  0]LogConfig: Setting CVar [[gc.BlueprintClusteringEnabled:0]]
+[2022.04.02-13.32.54:220][  0]LogConfig: Setting CVar [[gc.UseDisregardForGCOnDedicatedServers:0]]
+[2022.04.02-13.32.54:220][  0]LogConfig: Setting CVar [[gc.MultithreadedDestructionEnabled:1]]
+[2022.04.02-13.32.54:220][  0]LogConfig: Applying CVar settings from Section [/Script/Engine.NetworkSettings] File [C:/Users/natha/Documents/Unreal Projects/MyProject/Saved/Config/Windows/Engine.ini]
+[2022.04.02-13.32.54:220][  0]LogConfig: Applying CVar settings from Section [/Script/UnrealEd.CookerSettings] File [C:/Users/natha/Documents/Unreal Projects/MyProject/Saved/Config/Windows/Engine.ini]
+[2022.04.02-13.32.54:251][  0]LogConfig: Applying CVar settings from Section [ViewDistanceQuality@3] File [C:/Users/natha/Documents/Unreal Projects/MyProject/Saved/Config/Windows/Scalability.ini]
+[2022.04.02-13.32.54:251][  0]LogConfig: Setting CVar [[r.SkeletalMeshLODBias:0]]
+[2022.04.02-13.32.54:251][  0]LogConfig: Setting CVar [[r.ViewDistanceScale:1.0]]
+[2022.04.02-13.32.54:251][  0]LogConfig: Applying CVar settings from Section [AntiAliasingQuality@3] File [C:/Users/natha/Documents/Unreal Projects/MyProject/Saved/Config/Windows/Scalability.ini]
+[2022.04.02-13.32.54:251][  0]LogConfig: Setting CVar [[r.PostProcessAAQuality:4]]
+[2022.04.02-13.32.54:251][  0]LogConfig: Applying CVar settings from Section [ShadowQuality@3] File [C:/Users/natha/Documents/Unreal Projects/MyProject/Saved/Config/Windows/Scalability.ini]
+[2022.04.02-13.32.54:251][  0]LogConfig: Setting CVar [[r.LightFunctionQuality:1]]
+[2022.04.02-13.32.54:251][  0]LogConfig: Setting CVar [[r.ShadowQuality:5]]
+[2022.04.02-13.32.54:251][  0]LogConfig: Setting CVar [[r.Shadow.CSM.MaxCascades:10]]
+[2022.04.02-13.32.54:251][  0]LogConfig: Setting CVar [[r.Shadow.MaxResolution:2048]]
+[2022.04.02-13.32.54:251][  0]LogConfig: Setting CVar [[r.Shadow.MaxCSMResolution:2048]]
+[2022.04.02-13.32.54:251][  0]LogConfig: Setting CVar [[r.Shadow.RadiusThreshold:0.01]]
+[2022.04.02-13.32.54:251][  0]LogConfig: Setting CVar [[r.Shadow.DistanceScale:1.0]]
+[2022.04.02-13.32.54:251][  0]LogConfig: Setting CVar [[r.Shadow.CSM.TransitionScale:1.0]]
+[2022.04.02-13.32.54:251][  0]LogConfig: Setting CVar [[r.Shadow.PreShadowResolutionFactor:1.0]]
+[2022.04.02-13.32.54:251][  0]LogConfig: Setting CVar [[r.DistanceFieldShadowing:1]]
+[2022.04.02-13.32.54:251][  0]LogConfig: Setting CVar [[r.DistanceFieldAO:1]]
+[2022.04.02-13.32.54:251][  0]LogConfig: Setting CVar [[r.AOQuality:2]]
+[2022.04.02-13.32.54:251][  0]LogConfig: Setting CVar [[r.VolumetricFog:1]]
+[2022.04.02-13.32.54:251][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridPixelSize:8]]
+[2022.04.02-13.32.54:251][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridSizeZ:128]]
+[2022.04.02-13.32.54:251][  0]LogConfig: Setting CVar [[r.VolumetricFog.HistoryMissSupersampleCount:4]]
+[2022.04.02-13.32.54:251][  0]LogConfig: Setting CVar [[r.LightMaxDrawDistanceScale:1]]
+[2022.04.02-13.32.54:251][  0]LogConfig: Setting CVar [[r.CapsuleShadows:1]]
+[2022.04.02-13.32.54:251][  0]LogConfig: Applying CVar settings from Section [PostProcessQuality@3] File [C:/Users/natha/Documents/Unreal Projects/MyProject/Saved/Config/Windows/Scalability.ini]
+[2022.04.02-13.32.54:251][  0]LogConfig: Setting CVar [[r.MotionBlurQuality:4]]
+[2022.04.02-13.32.54:251][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMipLevelFactor:0.4]]
+[2022.04.02-13.32.54:251][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMaxQuality:100]]
+[2022.04.02-13.32.54:251][  0]LogConfig: Setting CVar [[r.AmbientOcclusionLevels:-1]]
+[2022.04.02-13.32.54:251][  0]LogConfig: Setting CVar [[r.AmbientOcclusionRadiusScale:1.0]]
+[2022.04.02-13.32.54:251][  0]LogConfig: Setting CVar [[r.DepthOfFieldQuality:2]]
+[2022.04.02-13.32.54:251][  0]LogConfig: Setting CVar [[r.RenderTargetPoolMin:400]]
+[2022.04.02-13.32.54:251][  0]LogConfig: Setting CVar [[r.LensFlareQuality:2]]
+[2022.04.02-13.32.54:251][  0]LogConfig: Setting CVar [[r.SceneColorFringeQuality:1]]
+[2022.04.02-13.32.54:251][  0]LogConfig: Setting CVar [[r.EyeAdaptationQuality:2]]
+[2022.04.02-13.32.54:251][  0]LogConfig: Setting CVar [[r.BloomQuality:5]]
+[2022.04.02-13.32.54:251][  0]LogConfig: Setting CVar [[r.FastBlurThreshold:100]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.Upscale.Quality:3]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.Tonemapper.GrainQuantization:1]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.LightShaftQuality:1]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.Filter.SizeScale:1]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.Tonemapper.Quality:5]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.DOF.Gather.AccumulatorQuality:1        ; higher gathering accumulator quality]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.DOF.Gather.PostfilterMethod:1          ; Median3x3 postfilering method]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.DOF.Gather.EnableBokehSettings:0       ; no bokeh simulation when gathering]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.DOF.Gather.RingCount:4                 ; medium number of samples when gathering]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.DOF.Scatter.ForegroundCompositing:1    ; additive foreground scattering]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.DOF.Scatter.BackgroundCompositing:2    ; additive background scattering]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.DOF.Scatter.EnableBokehSettings:1      ; bokeh simulation when scattering]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.DOF.Scatter.MaxSpriteRatio:0.1         ; only a maximum of 10% of scattered bokeh]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.DOF.Recombine.Quality:1                ; cheap slight out of focus]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.DOF.Recombine.EnableBokehSettings:0    ; no bokeh simulation on slight out of focus]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.DOF.TemporalAAQuality:1                ; more stable temporal accumulation]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxForegroundRadius:0.025]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxBackgroundRadius:0.025]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Applying CVar settings from Section [TextureQuality@3] File [C:/Users/natha/Documents/Unreal Projects/MyProject/Saved/Config/Windows/Scalability.ini]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.Streaming.MipBias:0]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.Streaming.AmortizeCPUToGPUCopy:0]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.Streaming.MaxNumTexturesToStreamPerFrame:0]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.Streaming.Boost:1]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.MaxAnisotropy:8]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.VT.MaxAnisotropy:8]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.Streaming.LimitPoolSizeToVRAM:0]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.Streaming.PoolSize:1000]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.Streaming.MaxEffectiveScreenSize:0]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Applying CVar settings from Section [EffectsQuality@3] File [C:/Users/natha/Documents/Unreal Projects/MyProject/Saved/Config/Windows/Scalability.ini]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.TranslucencyLightingVolumeDim:64]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.RefractionQuality:2]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.SSR.Quality:3]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.SSR.HalfResSceneColor:0]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.SceneColorFormat:4]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.DetailMode:2]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.TranslucencyVolumeBlur:1]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.MaterialQualityLevel:1 ; High quality]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.AnisotropicMaterials:1]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.SSS.Scale:1]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.SSS.SampleSet:2]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.SSS.Quality:1]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.SSS.HalfRes:0]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.SSGI.Quality:3]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.EmitterSpawnRateScale:1.0]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.ParticleLightQuality:2]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.FastApplyOnOpaque:1 ; Always have FastSkyLUT 1 in this case to avoid wrong sky]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.SampleCountMaxPerSlice:4]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.DepthResolution:16.0]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT:1]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMin:4.0]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMax:128.0]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMin:4.0]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMax:128.0]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.UseSmallFormat:0]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.SampleCount:10.0]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.MultiScatteringLUT.SampleCount:15.0]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.SkyLight.RealTimeReflectionCapture:1]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Applying CVar settings from Section [FoliageQuality@3] File [C:/Users/natha/Documents/Unreal Projects/MyProject/Saved/Config/Windows/Scalability.ini]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[foliage.DensityScale:1.0]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[grass.DensityScale:1.0]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Applying CVar settings from Section [ShadingQuality@3] File [C:/Users/natha/Documents/Unreal Projects/MyProject/Saved/Config/Windows/Scalability.ini]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.HairStrands.SkyLighting.IntegrationType:2]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.HairStrands.SkyAO.SampleCount:4]]
+[2022.04.02-13.32.54:252][  0]LogConfig: Setting CVar [[r.HairStrands.Visibility.MSAA.SamplePerPixel:4]]
+[2022.04.02-13.32.54:258][  0]LogInit: Selected Device Profile: [Windows]
+[2022.04.02-13.32.54:258][  0]LogInit: Applying CVar settings loaded from the selected device profile: [Windows]
+[2022.04.02-13.32.54:258][  0]LogHAL: Display: Platform has ~ 16 GB [17126166528 / 17179869184 / 16], which maps to Larger [LargestMinGB=32, LargerMinGB=12, DefaultMinGB=8, SmallerMinGB=6, SmallestMinGB=0)
+[2022.04.02-13.32.54:259][  0]LogInit: Going up to parent DeviceProfile []
+[2022.04.02-13.32.54:259][  0]LogConfig: Applying CVar settings from Section [ViewDistanceQuality@3] File [C:/Users/natha/Documents/Unreal Projects/MyProject/Saved/Config/Windows/Scalability.ini]
+[2022.04.02-13.32.54:259][  0]LogConfig: Setting CVar [[r.SkeletalMeshLODBias:0]]
+[2022.04.02-13.32.54:259][  0]LogConfig: Setting CVar [[r.ViewDistanceScale:1.0]]
+[2022.04.02-13.32.54:259][  0]LogConfig: Applying CVar settings from Section [AntiAliasingQuality@3] File [C:/Users/natha/Documents/Unreal Projects/MyProject/Saved/Config/Windows/Scalability.ini]
+[2022.04.02-13.32.54:259][  0]LogConfig: Setting CVar [[r.PostProcessAAQuality:4]]
+[2022.04.02-13.32.54:259][  0]LogConfig: Applying CVar settings from Section [ShadowQuality@3] File [C:/Users/natha/Documents/Unreal Projects/MyProject/Saved/Config/Windows/Scalability.ini]
+[2022.04.02-13.32.54:259][  0]LogConfig: Setting CVar [[r.LightFunctionQuality:1]]
+[2022.04.02-13.32.54:259][  0]LogConfig: Setting CVar [[r.ShadowQuality:5]]
+[2022.04.02-13.32.54:259][  0]LogConfig: Setting CVar [[r.Shadow.CSM.MaxCascades:10]]
+[2022.04.02-13.32.54:259][  0]LogConfig: Setting CVar [[r.Shadow.MaxResolution:2048]]
+[2022.04.02-13.32.54:259][  0]LogConfig: Setting CVar [[r.Shadow.MaxCSMResolution:2048]]
+[2022.04.02-13.32.54:259][  0]LogConfig: Setting CVar [[r.Shadow.RadiusThreshold:0.01]]
+[2022.04.02-13.32.54:259][  0]LogConfig: Setting CVar [[r.Shadow.DistanceScale:1.0]]
+[2022.04.02-13.32.54:259][  0]LogConfig: Setting CVar [[r.Shadow.CSM.TransitionScale:1.0]]
+[2022.04.02-13.32.54:259][  0]LogConfig: Setting CVar [[r.Shadow.PreShadowResolutionFactor:1.0]]
+[2022.04.02-13.32.54:259][  0]LogConfig: Setting CVar [[r.DistanceFieldShadowing:1]]
+[2022.04.02-13.32.54:259][  0]LogConfig: Setting CVar [[r.DistanceFieldAO:1]]
+[2022.04.02-13.32.54:259][  0]LogConfig: Setting CVar [[r.AOQuality:2]]
+[2022.04.02-13.32.54:259][  0]LogConfig: Setting CVar [[r.VolumetricFog:1]]
+[2022.04.02-13.32.54:259][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridPixelSize:8]]
+[2022.04.02-13.32.54:259][  0]LogConfig: Setting CVar [[r.VolumetricFog.GridSizeZ:128]]
+[2022.04.02-13.32.54:259][  0]LogConfig: Setting CVar [[r.VolumetricFog.HistoryMissSupersampleCount:4]]
+[2022.04.02-13.32.54:259][  0]LogConfig: Setting CVar [[r.LightMaxDrawDistanceScale:1]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.CapsuleShadows:1]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Applying CVar settings from Section [PostProcessQuality@3] File [C:/Users/natha/Documents/Unreal Projects/MyProject/Saved/Config/Windows/Scalability.ini]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.MotionBlurQuality:4]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMipLevelFactor:0.4]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.AmbientOcclusionMaxQuality:100]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.AmbientOcclusionLevels:-1]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.AmbientOcclusionRadiusScale:1.0]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.DepthOfFieldQuality:2]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.RenderTargetPoolMin:400]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.LensFlareQuality:2]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.SceneColorFringeQuality:1]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.EyeAdaptationQuality:2]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.BloomQuality:5]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.FastBlurThreshold:100]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.Upscale.Quality:3]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.Tonemapper.GrainQuantization:1]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.LightShaftQuality:1]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.Filter.SizeScale:1]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.Tonemapper.Quality:5]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.DOF.Gather.AccumulatorQuality:1        ; higher gathering accumulator quality]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.DOF.Gather.PostfilterMethod:1          ; Median3x3 postfilering method]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.DOF.Gather.EnableBokehSettings:0       ; no bokeh simulation when gathering]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.DOF.Gather.RingCount:4                 ; medium number of samples when gathering]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.DOF.Scatter.ForegroundCompositing:1    ; additive foreground scattering]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.DOF.Scatter.BackgroundCompositing:2    ; additive background scattering]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.DOF.Scatter.EnableBokehSettings:1      ; bokeh simulation when scattering]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.DOF.Scatter.MaxSpriteRatio:0.1         ; only a maximum of 10% of scattered bokeh]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.DOF.Recombine.Quality:1                ; cheap slight out of focus]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.DOF.Recombine.EnableBokehSettings:0    ; no bokeh simulation on slight out of focus]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.DOF.TemporalAAQuality:1                ; more stable temporal accumulation]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxForegroundRadius:0.025]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.DOF.Kernel.MaxBackgroundRadius:0.025]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Applying CVar settings from Section [TextureQuality@3] File [C:/Users/natha/Documents/Unreal Projects/MyProject/Saved/Config/Windows/Scalability.ini]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.Streaming.MipBias:0]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.Streaming.AmortizeCPUToGPUCopy:0]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.Streaming.MaxNumTexturesToStreamPerFrame:0]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.Streaming.Boost:1]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.MaxAnisotropy:8]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.VT.MaxAnisotropy:8]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.Streaming.LimitPoolSizeToVRAM:0]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.Streaming.PoolSize:1000]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.Streaming.MaxEffectiveScreenSize:0]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Applying CVar settings from Section [EffectsQuality@3] File [C:/Users/natha/Documents/Unreal Projects/MyProject/Saved/Config/Windows/Scalability.ini]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.TranslucencyLightingVolumeDim:64]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.RefractionQuality:2]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.SSR.Quality:3]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.SSR.HalfResSceneColor:0]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.SceneColorFormat:4]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.DetailMode:2]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.TranslucencyVolumeBlur:1]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.MaterialQualityLevel:1 ; High quality]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.AnisotropicMaterials:1]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.SSS.Scale:1]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.SSS.SampleSet:2]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.SSS.Quality:1]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.SSS.HalfRes:0]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.SSGI.Quality:3]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.EmitterSpawnRateScale:1.0]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.ParticleLightQuality:2]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.FastApplyOnOpaque:1 ; Always have FastSkyLUT 1 in this case to avoid wrong sky]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.SampleCountMaxPerSlice:4]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.AerialPerspectiveLUT.DepthResolution:16.0]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT:1]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMin:4.0]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.FastSkyLUT.SampleCountMax:128.0]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMin:4.0]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.SampleCountMax:128.0]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.UseSmallFormat:0]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.TransmittanceLUT.SampleCount:10.0]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.SkyAtmosphere.MultiScatteringLUT.SampleCount:15.0]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.SkyLight.RealTimeReflectionCapture:1]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Applying CVar settings from Section [FoliageQuality@3] File [C:/Users/natha/Documents/Unreal Projects/MyProject/Saved/Config/Windows/Scalability.ini]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[foliage.DensityScale:1.0]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[grass.DensityScale:1.0]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Applying CVar settings from Section [ShadingQuality@3] File [C:/Users/natha/Documents/Unreal Projects/MyProject/Saved/Config/Windows/Scalability.ini]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.HairStrands.SkyLighting.IntegrationType:2]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.HairStrands.SkyAO.SampleCount:4]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Setting CVar [[r.HairStrands.Visibility.MSAA.SamplePerPixel:4]]
+[2022.04.02-13.32.54:260][  0]LogConfig: Applying CVar settings from Section [Startup] File [../../../Engine/Config/ConsoleVariables.ini]
+[2022.04.02-13.32.54:270][  0]LogConfig: Setting CVar [[net.UseAdaptiveNetUpdateFrequency:0]]
+[2022.04.02-13.32.54:270][  0]LogConfig: Setting CVar [[p.chaos.AllowCreatePhysxBodies:1]]
+[2022.04.02-13.32.54:270][  0]LogConfig: Setting CVar [[fx.SkipVectorVMBackendOptimizations:1]]
+[2022.04.02-13.32.54:270][  0]LogConfig: Applying CVar settings from Section [ConsoleVariables] File [C:/Users/natha/Documents/Unreal Projects/MyProject/Saved/Config/Windows/Engine.ini]
+[2022.04.02-13.32.54:271][  0]LogConfig: Applying CVar settings from Section [ConsoleVariables] File [C:/Users/natha/Documents/Unreal Projects/MyProject/Saved/Config/Windows/Editor.ini]
+[2022.04.02-13.32.54:271][  0]LogInit: Computer: DESKTOP-UV8DQA1
+[2022.04.02-13.32.54:271][  0]LogInit: User: natha
+[2022.04.02-13.32.54:271][  0]LogInit: CPU Page size=4096, Cores=4
+[2022.04.02-13.32.54:271][  0]LogInit: High frequency timer resolution =10.000000 MHz
+[2022.04.02-13.32.54:271][  0]LogMemory: Memory total: Physical=15.9GB (16GB approx)
+[2022.04.02-13.32.54:271][  0]LogMemory: Platform Memory Stats for Windows
+[2022.04.02-13.32.54:271][  0]LogMemory: Process Physical Memory: 141.78 MB used, 141.78 MB peak
+[2022.04.02-13.32.54:271][  0]LogMemory: Process Virtual Memory: 112.68 MB used, 112.68 MB peak
+[2022.04.02-13.32.54:271][  0]LogMemory: Physical Memory: 6609.68 MB used,  9723.11 MB free, 16332.79 MB total
+[2022.04.02-13.32.54:271][  0]LogMemory: Virtual Memory: 134206712.00 MB used,  11016.54 MB free, 134217728.00 MB total
+[2022.04.02-13.32.54:292][  0]LogWindows: WindowsPlatformFeatures enabled
+[2022.04.02-13.32.55:028][  0]LogInit: Physics initialised using underlying interface: PhysX
+[2022.04.02-13.32.55:058][  0]LogInit: Using OS detected language (en-US).
+[2022.04.02-13.32.55:058][  0]LogInit: Using OS detected locale (en-US).
+[2022.04.02-13.32.55:408][  0]LogTextLocalizationManager: No specific localization for 'en-US' exists, so the 'en' localization will be used.
+[2022.04.02-13.32.56:313][  0]LogInit: Setting process to per monitor DPI aware
+[2022.04.02-13.32.56:890][  0]LogWindowsTextInputMethodSystem: Display: IME system deactivated.
+[2022.04.02-13.32.57:336][  0]LogSlate: New Slate User Created.  User Index 0, Is Virtual User: 0
+[2022.04.02-13.32.57:336][  0]LogSlate: Slate User Registered.  User Index 0, Is Virtual User: 0
+[2022.04.02-13.33.05:632][  0]LogD3D11RHI: Loaded GFSDK_Aftermath_Lib.x64.dll
+[2022.04.02-13.33.05:993][  0]LogHMD: Failed to initialize OpenVR with code 126
+[2022.04.02-13.33.06:013][  0]LogD3D11RHI: D3D11 min allowed feature level: 11_0
+[2022.04.02-13.33.06:013][  0]LogD3D11RHI: D3D11 max allowed feature level: 11_0
+[2022.04.02-13.33.06:013][  0]LogD3D11RHI: D3D11 adapters:
+[2022.04.02-13.33.06:118][  0]LogD3D11RHI:    0. 'NVIDIA GeForce GTX 960' (Feature Level 11_0)
+[2022.04.02-13.33.06:118][  0]LogD3D11RHI:       4053/0/8166 MB DedicatedVideo/DedicatedSystem/SharedSystem, Outputs:1, VendorId:0x10de
+[2022.04.02-13.33.06:120][  0]LogD3D11RHI:    1. 'Microsoft Basic Render Driver' (Feature Level 11_0)
+[2022.04.02-13.33.06:120][  0]LogD3D11RHI:       0/0/8166 MB DedicatedVideo/DedicatedSystem/SharedSystem, Outputs:0, VendorId:0x1414
+[2022.04.02-13.33.06:120][  0]LogD3D11RHI: Chosen D3D11 Adapter:
+[2022.04.02-13.33.06:120][  0]LogD3D11RHI:     Description : NVIDIA GeForce GTX 960
+[2022.04.02-13.33.06:120][  0]LogD3D11RHI:     VendorId    : 10de
+[2022.04.02-13.33.06:120][  0]LogD3D11RHI:     DeviceId    : 1401
+[2022.04.02-13.33.06:120][  0]LogD3D11RHI:     SubSysId    : 854d1043
+[2022.04.02-13.33.06:120][  0]LogD3D11RHI:     Revision    : 00a1
+[2022.04.02-13.33.06:120][  0]LogD3D11RHI:     DedicatedVideoMemory : 4250271744 bytes
+[2022.04.02-13.33.06:120][  0]LogD3D11RHI:     DedicatedSystemMemory : 0 bytes
+[2022.04.02-13.33.06:120][  0]LogD3D11RHI:     SharedSystemMemory : 8563083264 bytes
+[2022.04.02-13.33.06:120][  0]LogD3D11RHI:     AdapterLuid : 0 37739
+[2022.04.02-13.33.06:125][  0]LogD3D11RHI: Creating new Direct3DDevice
+[2022.04.02-13.33.06:125][  0]LogD3D11RHI:     GPU DeviceId: 0x1401 (for the marketing name, search the web for "GPU Device Id")
+[2022.04.02-13.33.06:125][  0]LogWindows: EnumDisplayDevices:
+[2022.04.02-13.33.06:125][  0]LogWindows:    0. 'NVIDIA GeForce GTX 960' (P:1 D:1)
+[2022.04.02-13.33.06:125][  0]LogWindows:    1. 'NVIDIA GeForce GTX 960' (P:0 D:0)
+[2022.04.02-13.33.06:125][  0]LogWindows:    2. 'NVIDIA GeForce GTX 960' (P:0 D:0)
+[2022.04.02-13.33.06:126][  0]LogWindows:    3. 'NVIDIA GeForce GTX 960' (P:0 D:0)
+[2022.04.02-13.33.06:126][  0]LogWindows: DebugString: FoundDriverCount:4 
+[2022.04.02-13.33.06:126][  0]LogD3D11RHI:     Adapter Name: NVIDIA GeForce GTX 960
+[2022.04.02-13.33.06:126][  0]LogD3D11RHI:   Driver Version: 496.13 (internal:30.0.14.9613, unified:496.13)
+[2022.04.02-13.33.06:126][  0]LogD3D11RHI:      Driver Date: 10-6-2021
+[2022.04.02-13.33.06:126][  0]LogRHI: Texture pool is 2837 MB (70% of 4053 MB)
+[2022.04.02-13.33.06:339][  0]LogD3D11RHI: Creating D3DDevice using adapter:
+[2022.04.02-13.33.06:339][  0]LogD3D11RHI:     Description : NVIDIA GeForce GTX 960
+[2022.04.02-13.33.06:339][  0]LogD3D11RHI:     VendorId    : 10de
+[2022.04.02-13.33.06:339][  0]LogD3D11RHI:     DeviceId    : 1401
+[2022.04.02-13.33.06:339][  0]LogD3D11RHI:     SubSysId    : 854d1043
+[2022.04.02-13.33.06:339][  0]LogD3D11RHI:     Revision    : 00a1
+[2022.04.02-13.33.06:339][  0]LogD3D11RHI:     DedicatedVideoMemory : 4250271744 bytes
+[2022.04.02-13.33.06:339][  0]LogD3D11RHI:     DedicatedSystemMemory : 0 bytes
+[2022.04.02-13.33.06:339][  0]LogD3D11RHI:     SharedSystemMemory : 8563083264 bytes
+[2022.04.02-13.33.06:339][  0]LogD3D11RHI:     AdapterLuid : 0 37739
+[2022.04.02-13.33.06:880][  0]LogD3D11RHI: RHI has support for 64 bit atomics
+[2022.04.02-13.33.06:900][  0]LogD3D11RHI: Async texture creation enabled
+[2022.04.02-13.33.06:900][  0]LogD3D11RHI: Array index from any shader is supported
+[2022.04.02-13.33.07:400][  0]LogD3D11RHI: GPU Timing Frequency: 1000.000000 (Debug: 2 1)
+[2022.04.02-13.33.07:958][  0]LogRHI: GeForceNow SDK initialized: 1
+[2022.04.02-13.33.09:161][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'AllDesktop'
+[2022.04.02-13.33.09:712][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android'
+[2022.04.02-13.33.09:712][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ASTC'
+[2022.04.02-13.33.09:712][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_DXT'
+[2022.04.02-13.33.09:712][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ETC2'
+[2022.04.02-13.33.09:712][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'AndroidClient'
+[2022.04.02-13.33.09:712][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ASTCClient'
+[2022.04.02-13.33.09:712][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_DXTClient'
+[2022.04.02-13.33.09:712][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_ETC2Client'
+[2022.04.02-13.33.09:712][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_Multi'
+[2022.04.02-13.33.09:712][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Android_MultiClient'
+[2022.04.02-13.33.09:866][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'IOSClient'
+[2022.04.02-13.33.09:866][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'IOS'
+[2022.04.02-13.33.10:121][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Linux'
+[2022.04.02-13.33.10:218][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxNoEditor'
+[2022.04.02-13.33.10:412][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxClient'
+[2022.04.02-13.33.10:457][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxServer'
+[2022.04.02-13.33.10:541][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxAArch64NoEditor'
+[2022.04.02-13.33.10:574][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxAArch64Client'
+[2022.04.02-13.33.11:012][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LinuxAArch64Server'
+[2022.04.02-13.33.11:356][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Lumin'
+[2022.04.02-13.33.11:356][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'LuminClient'
+[2022.04.02-13.33.11:445][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'MacNoEditor'
+[2022.04.02-13.33.11:491][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Mac'
+[2022.04.02-13.33.11:562][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'MacClient'
+[2022.04.02-13.33.11:581][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'MacServer'
+[2022.04.02-13.33.11:638][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'TVOSClient'
+[2022.04.02-13.33.11:638][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'TVOS'
+[2022.04.02-13.33.11:729][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsNoEditor'
+[2022.04.02-13.33.11:870][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'Windows'
+[2022.04.02-13.33.11:924][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsClient'
+[2022.04.02-13.33.11:947][  0]LogTargetPlatformManager: Display: Loaded TargetPlatform 'WindowsServer'
+[2022.04.02-13.33.11:947][  0]LogTargetPlatformManager: Display: Building Assets For Windows
+[2022.04.02-13.33.12:485][  0]LogAudioDebug: Display: Lib vorbis DLL was dynamically loaded.
+[2022.04.02-13.33.13:686][  0]LogTextureFormatOodle: Display: Oodle Texture 2.9.0 init RDO Off
+[2022.04.02-13.33.15:250][  0]LogRendererCore: Ray tracing is disabled. Reason: r.RayTracing=0.
+[2022.04.02-13.33.15:404][  0]LogShaderCompilers: Guid format shader working directory is -20 characters bigger than the processId version (../../../../../../Users/natha/Documents/Unreal Projects/MyProject/Intermediate/Shaders/WorkingDirectory/12952/).
+[2022.04.02-13.33.15:404][  0]LogShaderCompilers: Cleaned the shader compiler working directory 'C:/Users/natha/AppData/Local/Temp/UnrealShaderWorkingDir/8A69BF84426C648E80BFBEA78A82495A/'.
+[2022.04.02-13.33.15:405][  0]LogXGEController: Cannot use XGE Controller as Incredibuild is not installed on this machine.
+[2022.04.02-13.33.15:405][  0]LogShaderCompilers: Cannot use XGE Shader Compiler as Incredibuild is not installed on this machine.
+[2022.04.02-13.33.15:405][  0]LogShaderCompilers: Display: Using Local Shader Compiler.
+[2022.04.02-13.33.26:369][  0]LogDerivedDataCache: Display: Max Cache Size: 512 MB
+[2022.04.02-13.33.30:723][  0]LogDerivedDataCache: Loaded boot cache 4.31s 288MB C:/Users/natha/AppData/Local/UnrealEngine/4.27/DerivedDataCache/Boot.ddc.
+[2022.04.02-13.33.30:723][  0]LogDerivedDataCache: Display: Loaded Boot cache: C:/Users/natha/AppData/Local/UnrealEngine/4.27/DerivedDataCache/Boot.ddc
+[2022.04.02-13.33.30:723][  0]LogDerivedDataCache: FDerivedDataBackendGraph:  Pak pak cache file ../../../../../../Users/natha/Documents/Unreal Projects/MyProject/DerivedDataCache/DDC.ddp not found, will not use a pak cache.
+[2022.04.02-13.33.30:723][  0]LogDerivedDataCache: Unable to find inner node Pak for hierarchical cache Hierarchy.
+[2022.04.02-13.33.30:723][  0]LogDerivedDataCache: FDerivedDataBackendGraph:  CompressedPak pak cache file ../../../../../../Users/natha/Documents/Unreal Projects/MyProject/DerivedDataCache/Compressed.ddp not found, will not use a pak cache.
+[2022.04.02-13.33.30:723][  0]LogDerivedDataCache: Unable to find inner node CompressedPak for hierarchical cache Hierarchy.
+[2022.04.02-13.33.31:073][  0]LogDerivedDataCache: Display: Pak cache opened for reading ../../../Engine/DerivedDataCache/Compressed.ddp.
+[2022.04.02-13.33.31:073][  0]LogDerivedDataCache: FDerivedDataBackendGraph:  EnterprisePak pak cache file ../../../Enterprise/DerivedDataCache/Compressed.ddp not found, will not use a pak cache.
+[2022.04.02-13.33.31:073][  0]LogDerivedDataCache: Unable to find inner node EnterprisePak for hierarchical cache Hierarchy.
+[2022.04.02-13.33.31:615][  0]LogDerivedDataCache: Speed tests for C:/Users/natha/AppData/Local/UnrealEngine/Common/DerivedDataCache took 0.54 seconds
+[2022.04.02-13.33.31:615][  0]LogDerivedDataCache: Display: Performance to C:/Users/natha/AppData/Local/UnrealEngine/Common/DerivedDataCache: Latency=9.60ms. RandomReadSpeed=2.21MBs, RandomWriteSpeed=153.76MBs. Assigned SpeedClass 'Fast'
+[2022.04.02-13.33.31:615][  0]LogDerivedDataCache: Using Local data cache path C:/Users/natha/AppData/Local/UnrealEngine/Common/DerivedDataCache: Writable
+[2022.04.02-13.33.31:615][  0]LogDerivedDataCache: Shared data cache path not found in *engine.ini, will not use an Shared cache.
+[2022.04.02-13.33.31:615][  0]LogDerivedDataCache: Unable to find inner node Shared for hierarchical cache Hierarchy.
+[2022.04.02-13.33.32:109][  0]LogSlate: Using FreeType 2.10.0
+[2022.04.02-13.33.32:444][  0]LogSlate: SlateFontServices - WITH_FREETYPE: 1, WITH_HARFBUZZ: 1
+[2022.04.02-13.33.34:191][  0]LogAssetRegistry: FAssetRegistry took 0.0392 seconds to start up
+[2022.04.02-13.33.47:485][  0]LogInit: Selected Device Profile: [Windows]
+[2022.04.02-13.33.47:485][  0]LogInit: Active device profile: [00000162569DFC00][0000016244E57B80 49] Windows
+[2022.04.02-13.33.47:485][  0]LogInit: Profiles: [00000162569DFC00][0000016244E57B80 49] Windows, [00000162569A8500][000001625353C180 49] WindowsNoEditor, [00000162569DC500][0000016253540300 49] WindowsServer, [00000162569A9400][0000016253544480 49] WindowsClient, [00000162569DD300][0000016253548600 49] IOS, [00000162569AA600][000001625354C780 49] iPadAir, [00000162569DE500][0000016253550900 49] iPadAir2, [0000016256947B00][0000016253558BC0 49] IPadPro, [0000016256947C00][0000016253554C00 49] iPadAir3, [00000162569DF700][0000016244E5AD40 49] iPadAir4, [0000016256944A00][000001625355CE80 49] iPadMini2, [00000162569DC800][0000016255142FC0 49] iPadMini3, [0000016256946B00][0000016255147100 49] iPadMini4, [00000162569DEC00][000001625514F280 49] iPadMini5, [000001625698F400][0000016255157540 49] iPhone6, [000001625698F500][0000016255153580 49] iPodTouch6, [0000016256946000][000001625515F840 49] iPhone7, [0000016256946100][000001625515B880 49] iPodTouch7, [000001625698C900][0000016255163A00 49] iPhone5S, [0000016256947700][0000016255167B80 49] iPhone6Plus, [000001625698EC00][000001625516A180 49] iPhone6S, [0000016256945A00][000001625516E300 49] iPhone6SPlus, [000001625698F200][0000016255172480 49] iPhone7Plus, [0000016256945100][0000016255176600 49] iPhoneSE, [000001625698CF00][000001625517A780 49] iPhone8, [0000016256947F00][000001625517E900 49] iPhone8Plus, [000001625698F800][0000016255182A80 49] iPhoneX, [0000016256945300][0000016255186C00 49] iPhoneXS, [000001625698C500][000001625518AD80 49] iPhoneXSMax, [0000016256946D00][000001625518EF00 49] iPhoneXR, [000001625698ED00][000001625514B040 49] iPhone11, [0000016256946200][0000016255193180 49] iPhone11Pro, [000001625698C800][00000162551972C0 49] iPhone11ProMax, [0000016256945900][000001625519F440 49] iPhoneSE2, [000001625698F000][00000162551A35C0 49] iPhone12Mini, [0000016256945800][00000162551A7740 49] iPhone12, [000001625698FC00][00000162551AB8C0 49] iPhone12Pro, [0000016256945600][00000162551AFA40 49] iPhone12ProMax, [000001625698CA00][00000162551B3BC0 49] iPadPro105, [0000016256944C00][00000162551B61C0 49] iPadPro129, [000001625698C100][00000162551BA340 49] iPadPro97, [0000016256946800][00000162551BE4C0 49] iPadPro2_129, [000001625698FB00][00000162551C2640 49] iPad5, [0000016256945D00][00000162551C67C0 49] iPad6, [000001625698DA00][00000162551CA940 49] iPad7, [0000016256944200][00000162551CEAC0 49] iPad8, [000001625698D700][00000162551D2C40 49] iPadPro11, [0000016256945400][00000162551D6DC0 49] iPadPro2_11, [000001625698EF00][00000162551DAF40 49] iPadPro3_129, [0000016256947100][00000162551DF0C0 49] iPadPro4_129, [000001625698F600][000001625519B200 49] AppleTV, [0000016256945200][00000162551E3340 49] AppleTV4K, [000001625698F100][00000162551E7480 49] TVOS, [0000016256944B00][00000162551EB5C0 49] Mac, [000001625698D800][00000162551F3740 49] MacClient, [0000016256945C00][00000162551F78C0 49] MacNoEditor, [000001625698D000][00000162551FBA40 49] MacServer, [0000016256945B00][00000162551FFBC0 49] Linux, [000001625698E600][00000162552021C0 49] LinuxAArch64, [0000016256947A00][0000016255206340 49] LinuxNoEditor, [000001625698CC00][000001625520A4C0 49] LinuxAArch64NoEditor, [00000162569AB300][0000016257220640 49] LinuxClient, [0000016256A11A00][00000162572247C0 49] LinuxAArch64Client, [00000162569A9800][0000016257228940 49] LinuxServer, [0000016256A10800][000001625722CAC0 49] LinuxAArch64Server, [00000162569A8E00][0000016257230C40 49] Android, [0000016256A11200][0000016257234DC0 49] Android_Low, [00000162569A9A00][0000016257238F40 49] Android_Mid, [0000016256A12900][000001625723D0C0 49] Android_High, [00000162569A8F00][0000016257241240 49] Android_Default, [0000016256A11E00][00000162551EF380 49] Android_Adreno4xx, [00000162569AA300][00000162572454C0 49] Android_Adreno5xx_Low, [0000016256A11F00][0000016257249600 49] Android_Adreno5xx, [00000162569ABF00][000001625724D740 49] Android_Adreno6xx, [0000016256A11900][00000162572558C0 49] Android_Adreno6xx_Vulkan, [00000162569AAE00][0000016257259A40 49] Android_Mali_T6xx, [0000016256A13100][000001625725DBC0 49] Android_Mali_T7xx, [00000162569AAD00][00000162572601C0 49] Android_Mali_T8xx, [0000016256A10D00][0000016257264340 49] Android_Mali_G71, [00000162569AAC00][00000162572684C0 49] Android_Mali_G72, [0000016256A10F00][000001625726C640 49] Android_Mali_G72_Vulkan, [00000162569A9600][00000162572707C0 49] Android_Mali_G76, [0000016256A11C00][0000016257274940 49] Android_Mali_G76_Vulkan, [000001625698F300][0000016257278AC0 49] Android_Mali_G77, [0000016256A10600][000001625727CC40 49] Android_Mali_G77_Vulkan, [000001625698D600][0000016257280DC0 49] Android_Mali_G78, [0000016256A12000][0000016257284F40 49] Android_Mali_G78_Vulkan, [000001625698D500][00000162572890C0 49] Android_Mali_G710, [0000016256A10A00][000001625728D240 49] Android_Mali_G710_Vulkan, [000001625698E100][00000162572913C0 49] Android_Vulkan_SM5, [0000016256A10900][0000016257295540 49] Android_PowerVR_G6xxx, [000001625698F900][0000016257251680 49] Android_PowerVR_GT7xxx, [0000016256A12F00][00000162572997C0 49] Android_PowerVR_GE8xxx, [000001625698C200][000001625729D900 49] Android_PowerVR_GM9xxx, [0000016256A12700][00000162572A5A80 49] Android_PowerVR_GM9xxx_Vulkan, [000001625698DC00][00000162572A9C00 49] Android_TegraK1, [0000016256A13000][00000162572AC200 49] Android_Unknown_Vulkan, [000001625698FD00][00000162572B0380 49] Lumin, [0000016256A11400][00000162572B4500 49] Lumin_Desktop, [000001625698E900][00000162572B8680 49] HoloLens, 
+[2022.04.02-13.33.53:838][  0]LogMeshReduction: Using QuadricMeshReduction for automatic static mesh reduction
+[2022.04.02-13.33.53:838][  0]LogMeshReduction: Using SimplygonMeshReduction for automatic skeletal mesh reduction
+[2022.04.02-13.33.53:838][  0]LogMeshReduction: Using ProxyLODMeshReduction for automatic mesh merging
+[2022.04.02-13.33.53:838][  0]LogMeshReduction: No distributed automatic mesh merging module available
+[2022.04.02-13.33.53:838][  0]LogMeshMerging: No distributed automatic mesh merging module available
+[2022.04.02-13.33.54:650][  0]LogNetVersion: MyProject 1.0.0, NetCL: 17155196, EngineNetVer: 17, GameNetVer: 0 (Checksum: 3629800737)
+[2022.04.02-13.34.16:863][  0]LogTexture: Default maximum texture size for cubemaps generated from long-lat sources has been changed from 512 to unlimited. In order to preserve old behaiour for '/Engine/MapTemplates/Sky/DaylightAmbientCubemap.DaylightAmbientCubemap', its maximum texture size has been explicitly set to 512.
+[2022.04.02-13.34.17:435][  0]LogHMD: PokeAHoleMaterial loaded successfully
+[2022.04.02-13.34.17:495][  0]LogUObjectArray: 17178 objects as part of root set at end of initial load.
+[2022.04.02-13.34.17:495][  0]LogUObjectAllocator: 4302048 out of 0 bytes used by permanent object pool.
+[2022.04.02-13.34.17:495][  0]LogUObjectArray: CloseDisregardForGC: 0/0 objects in disregard for GC pool
+[2022.04.02-13.34.22:520][  0]LogNiagaraDebuggerClient: Niagara Debugger Client Initialized | Session: 609C380A468ED5D462E920A4E644E546 | Instance: A8466F3B411E39B8FBBE528C67F2364B (DESKTOP-UV8DQA1-12952).
+[2022.04.02-13.34.24:266][  0]LogPython: Using Python 3.7.7
+[2022.04.02-13.34.26:635][  0]LogTcpMessaging: Initializing TcpMessaging bridge
+[2022.04.02-13.34.26:688][  0]LogUdpMessaging: Initializing bridge on interface 0.0.0.0:0 to multicast group 230.0.0.1:6666.
+[2022.04.02-13.34.27:410][  0]LogStats: UGameplayTagsManager::InitializeManager -  0.006 s
+[2022.04.02-13.34.34:788][  0]SourceControl: Source control is disabled
+[2022.04.02-13.34.34:788][  0]SourceControl: Source control is disabled
+[2022.04.02-13.34.34:966][  0]SourceControl: Source control is disabled
+[2022.04.02-13.34.35:008][  0]SourceControl: Source control is disabled
+[2022.04.02-13.34.35:110][  0]SourceControl: Source control is disabled
+[2022.04.02-13.34.35:204][  0]LogUProjectInfo: Found projects:
+[2022.04.02-13.34.37:650][  0]LogOpenImageDenoise: OIDN starting up
+[2022.04.02-13.34.38:039][  0]LogAndroidPermission: UAndroidPermissionCallbackProxy::GetInstance
+[2022.04.02-13.34.38:281][  0]LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+[2022.04.02-13.34.38:281][  0]LogAudioCaptureCore: Display: No Audio Capture implementations found. Audio input will be silent.
+[2022.04.02-13.34.40:095][  0]LogCollectionManager: Loaded 0 collections in 0.002267 seconds
+[2022.04.02-13.34.40:578][  0]LogFileCache: Scanning file cache for directory 'C:/Users/natha/Documents/Unreal Projects/MyProject/Saved/Collections/' took 0.00s
+[2022.04.02-13.34.40:578][  0]LogFileCache: Scanning file cache for directory 'C:/Users/natha/Documents/Unreal Projects/MyProject/Content/Developers/natha/Collections/' took 0.00s
+[2022.04.02-13.34.40:578][  0]LogFileCache: Scanning file cache for directory 'C:/Users/natha/Documents/Unreal Projects/MyProject/Content/Collections/' took 0.00s
+[2022.04.02-13.34.40:677][  0]LogOcInput: OculusInput pre-init called
+[2022.04.02-13.34.42:033][  0]LogEngine: Initializing Engine...
+[2022.04.02-13.34.42:181][  0]LogHMD: Failed to initialize OpenVR with code 108
+[2022.04.02-13.34.42:298][  0]LogHMD: Optional extension XR_VARJO_quad_views is not available
+[2022.04.02-13.34.42:298][  0]LogHMD: Warning: Required extension XR_EXT_eye_gaze_interaction is not available
+[2022.04.02-13.34.42:298][  0]LogHMD: Could not enable all required OpenXR extensions for OpenXREyeTracker on current system. This plugin will be loaded but ignored, but will be enabled on a target platform that supports the required extension.
+[2022.04.02-13.34.42:832][  0]LogHMD: Failed to get an OpenXR system, result is XR_ERROR_FORM_FACTOR_UNAVAILABLE. Please check that your runtime supports VR headsets.
+[2022.04.02-13.34.42:858][  0]LogMagicLeap: Warning: VR disabled because ZI is not enabled.  To enable, in the editor, Edit -> Project Settings -> Plugins -> Magic Leap Plugin -> Enable Zero Iteration
+[2022.04.02-13.34.43:745][  0]LogInit: Initializing FReadOnlyCVARCache
+[2022.04.02-13.34.43:811][  0]LogAIModule: Creating AISystem for world Untitled
+[2022.04.02-13.34.43:812][  0]LogAudio: Display: Initializing Audio Device Manager...
+[2022.04.02-13.34.43:859][  0]LogAudio: Display: Loading Default Audio Settings Objects...
+[2022.04.02-13.34.43:874][  0]LogAudio: Display: No default SoundConcurrencyObject specified (or failed to load).
+[2022.04.02-13.34.43:895][  0]LogAudio: Display: Audio Device Manager Initialized
+[2022.04.02-13.34.43:895][  0]LogAudio: Display: Creating Audio Device:                 Id: 1, Scope: Shared, Realtime: True
+[2022.04.02-13.34.43:895][  0]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2022.04.02-13.34.43:895][  0]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2022.04.02-13.34.43:895][  0]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2022.04.02-13.34.43:895][  0]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2022.04.02-13.34.43:895][  0]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2022.04.02-13.34.43:895][  0]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2022.04.02-13.34.43:895][  0]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2022.04.02-13.34.43:895][  0]LogAudio: Display: AudioDevice MaxSources: 32
+[2022.04.02-13.34.43:896][  0]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2022.04.02-13.34.43:896][  0]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2022.04.02-13.34.43:896][  0]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2022.04.02-13.34.43:896][  0]LogAudioMixer: Display: Initializing audio mixer.
+[2022.04.02-13.34.44:017][  0]LogAudioMixer: Display: 0: FrontLeft
+[2022.04.02-13.34.44:017][  0]LogAudioMixer: Display: 1: FrontRight
+[2022.04.02-13.34.44:036][  0]LogAudioMixer: Display: Using Audio Device MAGNAVOX TV (NVIDIA High Definition Audio)
+[2022.04.02-13.34.44:114][  0]LogAudioMixer: Display: Initializing Sound Submixes...
+[2022.04.02-13.34.44:164][  0]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2022.04.02-13.34.44:164][  0]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2022.04.02-13.34.44:165][  0]LogAudioMixer: Display: Creating Master Submix 'MasterEQSubmixDefault'
+[2022.04.02-13.34.44:165][  0]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called
+[2022.04.02-13.34.44:165][  0]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048
+[2022.04.02-13.34.44:167][  0]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal()
+[2022.04.02-13.34.44:167][  0]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time
+[2022.04.02-13.34.44:167][  0]LogInit: FAudioDevice initialized.
+[2022.04.02-13.34.44:167][  0]LogAudio: Display: Audio Device (ID: 1) registered with world 'Untitled'.
+[2022.04.02-13.34.44:167][  0]LogNetVersion: Set ProjectVersion to 1.0.0.0. Version Checksum will be recalculated on next use.
+[2022.04.02-13.34.44:818][  0]LogDerivedDataCache: Saved boot cache 0.65s 288MB C:/Users/natha/AppData/Local/UnrealEngine/4.27/DerivedDataCache/Boot.ddc.
+[2022.04.02-13.34.44:821][  0]LogInit: Texture streaming: Enabled
+[2022.04.02-13.34.44:922][  0]LogAnalytics: Display: [UEEditor.Rocket.Release] APIServer = https://datarouter.ol.epicgames.com/. AppVersion = 4.27.2-18319896+++UE4+Release-4.27
+[2022.04.02-13.34.44:950][  0]LogEngineSessionManager: EngineSessionManager initialized
+[2022.04.02-13.34.44:950][  0]LogEditorSessionSummary: Verbose: Initializing EditorSessionSummaryWriter for editor session tracking
+[2022.04.02-13.34.44:962][  0]LogEditorSessionSummary: EditorSessionSummaryWriter initialized
+[2022.04.02-13.34.45:092][  0]LogInit: Transaction tracking system initialized
+[2022.04.02-13.34.45:655][  0]BlueprintLog: New page: Editor Load
+[2022.04.02-13.34.47:083][  0]LocalizationService: Localization service is disabled
+[2022.04.02-13.34.47:613][  0]TimingProfiler: Initialize
+[2022.04.02-13.34.47:614][  0]TimingProfiler: OnSessionChanged
+[2022.04.02-13.34.47:615][  0]LoadingProfiler: Initialize
+[2022.04.02-13.34.47:615][  0]LoadingProfiler: OnSessionChanged
+[2022.04.02-13.34.47:615][  0]NetworkingProfiler: Initialize
+[2022.04.02-13.34.47:615][  0]NetworkingProfiler: OnSessionChanged
+[2022.04.02-13.34.47:615][  0]MemoryProfiler: Initialize
+[2022.04.02-13.34.47:615][  0]MemoryProfiler: OnSessionChanged
+[2022.04.02-13.34.52:069][  0]LogFileCache: Scanning file cache for directory 'C:/Users/natha/Documents/Unreal Projects/MyProject/Content/' took 0.02s
+[2022.04.02-13.34.52:069][  0]LogCook: Display: CookSettings for Memory: MemoryMaxUsedVirtual 0MiB, MemoryMaxUsedPhysical 16384MiB, MemoryMinFreeVirtual 0MiB, MemoryMinFreePhysical 1024MiB
+[2022.04.02-13.34.52:069][  0]LogCook: Display: Mobile HDR setting 1
+[2022.04.02-13.34.56:709][  0]LogStats: FGameplayAbilitiesEditorModule::GameplayTagTreeChanged -  0.000 s
+[2022.04.02-13.34.59:069][  0]LogInit: Display: Engine is initialized. Leaving FEngineLoop::Init()
+[2022.04.02-13.34.59:130][  0]SourceControl: Source control is disabled
+[2022.04.02-13.34.59:130][  0]LogUnrealEdMisc: Loading editor; pre map load, took 181.314
+[2022.04.02-13.34.59:144][  0]Cmd: MAP LOAD FILE="../../../../../../Users/natha/Documents/Unreal Projects/MyProject/Content/ThirdPersonCPP/Maps/ThirdPersonExampleMap.umap" TEMPLATE=0 SHOWPROGRESS=1 FEATURELEVEL=3
+[2022.04.02-13.34.59:155][  0]LightingResults: New page: Lighting Build
+[2022.04.02-13.34.59:177][  0]LogWorld: UWorld::CleanupWorld for Untitled, bSessionEnded=true, bCleanupResources=true
+[2022.04.02-13.34.59:178][  0]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.04.02-13.34.59:178][  0]MapCheck: New page: Map Check
+[2022.04.02-13.34.59:178][  0]LightingResults: New page: Lighting Build
+[2022.04.02-13.34.59:185][  0]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2022.04.02-13.34.59:190][  0]LogUObjectHash: Compacting FUObjectHashTables data took   1.33ms
+[2022.04.02-13.35.00:779][  0]LogAudio: Display: Audio Device (ID: 1) registered with world 'ThirdPersonExampleMap'.
+[2022.04.02-13.35.00:780][  0]LogAIModule: Creating AISystem for world ThirdPersonExampleMap
+[2022.04.02-13.35.00:891][  0]LogEditorServer: Finished looking for orphan Actors (0.000 secs)
+[2022.04.02-13.35.00:922][  0]LogUObjectHash: Compacting FUObjectHashTables data took   0.99ms
+[2022.04.02-13.35.00:974][  0]Cmd: MAP CHECKDEP NOCLEARLOG
+[2022.04.02-13.35.00:974][  0]MapCheck: Map check complete: 0 Error(s), 0 Warning(s), took 0.181ms to complete.
+[2022.04.02-13.35.00:974][  0]LogFileHelpers: Loading map 'ThirdPersonExampleMap' took 1.830
+[2022.04.02-13.35.01:060][  0]LogUnrealEdMisc: Total Editor Startup Time, took 183.244
+[2022.04.02-13.35.01:500][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2022.04.02-13.35.01:508][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2022.04.02-13.35.01:516][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2022.04.02-13.35.01:522][  0]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2022.04.02-13.35.01:609][  0]LogNativeClassHierarchy: Verbose: Native class hierarchy populated in 0.0112 seconds. Added 3929 classes and 944 folders.
+[2022.04.02-13.35.01:695][  0]LogNativeClassHierarchy: Verbose: Native class hierarchy updated for 'WidgetCarousel' in 0.0003 seconds. Added 0 classes and 0 folders.
+[2022.04.02-13.35.01:843][  0]LogPakFile: PakFile PrimaryIndexSize=187
+[2022.04.02-13.35.01:843][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.04.02-13.35.01:843][  0]LogPakFile: PakFile FullDirectoryIndexSize=148
+[2022.04.02-13.35.01:869][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/FP_FirstPerson.upack' (chunk index -1, root 'root:/') mounted
+[2022.04.02-13.35.01:869][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/FP_FirstPerson.upack)
+[2022.04.02-13.35.01:869][  0]LogPakFile: OnPakFileMounted2Time == 0.026020
+[2022.04.02-13.35.01:993][  0]LogPakFile: PakFile PrimaryIndexSize=189
+[2022.04.02-13.35.01:993][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.04.02-13.35.01:993][  0]LogPakFile: PakFile FullDirectoryIndexSize=152
+[2022.04.02-13.35.01:993][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/FP_FirstPersonBP.upack' (chunk index -1, root 'root:/') mounted
+[2022.04.02-13.35.01:993][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/FP_FirstPersonBP.upack)
+[2022.04.02-13.35.01:993][  0]LogPakFile: OnPakFileMounted2Time == 0.000056
+[2022.04.02-13.35.02:026][  0]LogPakFile: PakFile PrimaryIndexSize=191
+[2022.04.02-13.35.02:026][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.04.02-13.35.02:026][  0]LogPakFile: PakFile FullDirectoryIndexSize=160
+[2022.04.02-13.35.02:026][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/MobileStarterContent.upack' (chunk index -1, root 'root:/') mounted
+[2022.04.02-13.35.02:026][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/MobileStarterContent.upack)
+[2022.04.02-13.35.02:026][  0]LogPakFile: OnPakFileMounted2Time == 0.000109
+[2022.04.02-13.35.02:035][  0]LogPakFile: PakFile PrimaryIndexSize=185
+[2022.04.02-13.35.02:035][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.04.02-13.35.02:035][  0]LogPakFile: PakFile FullDirectoryIndexSize=148
+[2022.04.02-13.35.02:035][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/StarterContent.upack' (chunk index -1, root 'root:/') mounted
+[2022.04.02-13.35.02:035][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/StarterContent.upack)
+[2022.04.02-13.35.02:035][  0]LogPakFile: OnPakFileMounted2Time == 0.000063
+[2022.04.02-13.35.02:103][  0]LogPakFile: PakFile PrimaryIndexSize=190
+[2022.04.02-13.35.02:103][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.04.02-13.35.02:103][  0]LogPakFile: PakFile FullDirectoryIndexSize=154
+[2022.04.02-13.35.02:103][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_2DSideScroller.upack' (chunk index -1, root 'root:/') mounted
+[2022.04.02-13.35.02:103][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_2DSideScroller.upack)
+[2022.04.02-13.35.02:103][  0]LogPakFile: OnPakFileMounted2Time == 0.000052
+[2022.04.02-13.35.02:130][  0]LogPakFile: PakFile PrimaryIndexSize=192
+[2022.04.02-13.35.02:130][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.04.02-13.35.02:130][  0]LogPakFile: PakFile FullDirectoryIndexSize=158
+[2022.04.02-13.35.02:130][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_2DSideScrollerBP.upack' (chunk index -1, root 'root:/') mounted
+[2022.04.02-13.35.02:130][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_2DSideScrollerBP.upack)
+[2022.04.02-13.35.02:130][  0]LogPakFile: OnPakFileMounted2Time == 0.000102
+[2022.04.02-13.35.02:146][  0]LogPakFile: PakFile PrimaryIndexSize=182
+[2022.04.02-13.35.02:146][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.04.02-13.35.02:146][  0]LogPakFile: PakFile FullDirectoryIndexSize=138
+[2022.04.02-13.35.02:146][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_Flying.upack' (chunk index -1, root 'root:/') mounted
+[2022.04.02-13.35.02:146][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_Flying.upack)
+[2022.04.02-13.35.02:146][  0]LogPakFile: OnPakFileMounted2Time == 0.000069
+[2022.04.02-13.35.02:174][  0]LogPakFile: PakFile PrimaryIndexSize=184
+[2022.04.02-13.35.02:174][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.04.02-13.35.02:174][  0]LogPakFile: PakFile FullDirectoryIndexSize=142
+[2022.04.02-13.35.02:174][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_FlyingBP.upack' (chunk index -1, root 'root:/') mounted
+[2022.04.02-13.35.02:174][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_FlyingBP.upack)
+[2022.04.02-13.35.02:174][  0]LogPakFile: OnPakFileMounted2Time == 0.000042
+[2022.04.02-13.35.02:235][  0]LogPakFile: PakFile PrimaryIndexSize=188
+[2022.04.02-13.35.02:235][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.04.02-13.35.02:235][  0]LogPakFile: PakFile FullDirectoryIndexSize=150
+[2022.04.02-13.35.02:235][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_HandheldARBP.upack' (chunk index -1, root 'root:/') mounted
+[2022.04.02-13.35.02:235][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_HandheldARBP.upack)
+[2022.04.02-13.35.02:235][  0]LogPakFile: OnPakFileMounted2Time == 0.000051
+[2022.04.02-13.35.02:290][  0]LogPakFile: PakFile PrimaryIndexSize=182
+[2022.04.02-13.35.02:290][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.04.02-13.35.02:290][  0]LogPakFile: PakFile FullDirectoryIndexSize=138
+[2022.04.02-13.35.02:290][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_Puzzle.upack' (chunk index -1, root 'root:/') mounted
+[2022.04.02-13.35.02:290][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_Puzzle.upack)
+[2022.04.02-13.35.02:290][  0]LogPakFile: OnPakFileMounted2Time == 0.000072
+[2022.04.02-13.35.02:313][  0]LogPakFile: PakFile PrimaryIndexSize=184
+[2022.04.02-13.35.02:314][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.04.02-13.35.02:314][  0]LogPakFile: PakFile FullDirectoryIndexSize=142
+[2022.04.02-13.35.02:314][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_PuzzleBP.upack' (chunk index -1, root 'root:/') mounted
+[2022.04.02-13.35.02:314][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_PuzzleBP.upack)
+[2022.04.02-13.35.02:314][  0]LogPakFile: OnPakFileMounted2Time == 0.000203
+[2022.04.02-13.35.02:336][  0]LogPakFile: PakFile PrimaryIndexSize=183
+[2022.04.02-13.35.02:337][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.04.02-13.35.02:337][  0]LogPakFile: PakFile FullDirectoryIndexSize=140
+[2022.04.02-13.35.02:337][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_Rolling.upack' (chunk index -1, root 'root:/') mounted
+[2022.04.02-13.35.02:337][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_Rolling.upack)
+[2022.04.02-13.35.02:337][  0]LogPakFile: OnPakFileMounted2Time == 0.000044
+[2022.04.02-13.35.02:343][  0]LogPakFile: PakFile PrimaryIndexSize=185
+[2022.04.02-13.35.02:343][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.04.02-13.35.02:343][  0]LogPakFile: PakFile FullDirectoryIndexSize=144
+[2022.04.02-13.35.02:343][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_RollingBP.upack' (chunk index -1, root 'root:/') mounted
+[2022.04.02-13.35.02:343][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_RollingBP.upack)
+[2022.04.02-13.35.02:343][  0]LogPakFile: OnPakFileMounted2Time == 0.000041
+[2022.04.02-13.35.02:363][  0]LogPakFile: PakFile PrimaryIndexSize=188
+[2022.04.02-13.35.02:363][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.04.02-13.35.02:363][  0]LogPakFile: PakFile FullDirectoryIndexSize=150
+[2022.04.02-13.35.02:363][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_SideScroller.upack' (chunk index -1, root 'root:/') mounted
+[2022.04.02-13.35.02:363][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_SideScroller.upack)
+[2022.04.02-13.35.02:363][  0]LogPakFile: OnPakFileMounted2Time == 0.000041
+[2022.04.02-13.35.02:376][  0]LogPakFile: PakFile PrimaryIndexSize=190
+[2022.04.02-13.35.02:376][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.04.02-13.35.02:376][  0]LogPakFile: PakFile FullDirectoryIndexSize=154
+[2022.04.02-13.35.02:376][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_SideScrollerBP.upack' (chunk index -1, root 'root:/') mounted
+[2022.04.02-13.35.02:376][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_SideScrollerBP.upack)
+[2022.04.02-13.35.02:376][  0]LogPakFile: OnPakFileMounted2Time == 0.000043
+[2022.04.02-13.35.02:382][  0]LogPakFile: PakFile PrimaryIndexSize=187
+[2022.04.02-13.35.02:382][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.04.02-13.35.02:382][  0]LogPakFile: PakFile FullDirectoryIndexSize=148
+[2022.04.02-13.35.02:382][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_ThirdPerson.upack' (chunk index -1, root 'root:/') mounted
+[2022.04.02-13.35.02:382][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_ThirdPerson.upack)
+[2022.04.02-13.35.02:382][  0]LogPakFile: OnPakFileMounted2Time == 0.000040
+[2022.04.02-13.35.02:388][  0]LogPakFile: PakFile PrimaryIndexSize=189
+[2022.04.02-13.35.02:388][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.04.02-13.35.02:388][  0]LogPakFile: PakFile FullDirectoryIndexSize=152
+[2022.04.02-13.35.02:388][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_ThirdPersonBP.upack' (chunk index -1, root 'root:/') mounted
+[2022.04.02-13.35.02:388][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_ThirdPersonBP.upack)
+[2022.04.02-13.35.02:388][  0]LogPakFile: OnPakFileMounted2Time == 0.000041
+[2022.04.02-13.35.02:394][  0]LogPakFile: PakFile PrimaryIndexSize=183
+[2022.04.02-13.35.02:394][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.04.02-13.35.02:394][  0]LogPakFile: PakFile FullDirectoryIndexSize=140
+[2022.04.02-13.35.02:394][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_TopDown.upack' (chunk index -1, root 'root:/') mounted
+[2022.04.02-13.35.02:394][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_TopDown.upack)
+[2022.04.02-13.35.02:394][  0]LogPakFile: OnPakFileMounted2Time == 0.000049
+[2022.04.02-13.35.02:400][  0]LogPakFile: PakFile PrimaryIndexSize=185
+[2022.04.02-13.35.02:400][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.04.02-13.35.02:400][  0]LogPakFile: PakFile FullDirectoryIndexSize=144
+[2022.04.02-13.35.02:400][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_TopDownBP.upack' (chunk index -1, root 'root:/') mounted
+[2022.04.02-13.35.02:400][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_TopDownBP.upack)
+[2022.04.02-13.35.02:400][  0]LogPakFile: OnPakFileMounted2Time == 0.000049
+[2022.04.02-13.35.02:412][  0]LogPakFile: PakFile PrimaryIndexSize=185
+[2022.04.02-13.35.02:412][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.04.02-13.35.02:412][  0]LogPakFile: PakFile FullDirectoryIndexSize=144
+[2022.04.02-13.35.02:413][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_TwinStick.upack' (chunk index -1, root 'root:/') mounted
+[2022.04.02-13.35.02:413][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_TwinStick.upack)
+[2022.04.02-13.35.02:413][  0]LogPakFile: OnPakFileMounted2Time == 0.000070
+[2022.04.02-13.35.02:445][  0]LogPakFile: PakFile PrimaryIndexSize=187
+[2022.04.02-13.35.02:445][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.04.02-13.35.02:445][  0]LogPakFile: PakFile FullDirectoryIndexSize=148
+[2022.04.02-13.35.02:445][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_TwinStickBP.upack' (chunk index -1, root 'root:/') mounted
+[2022.04.02-13.35.02:445][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_TwinStickBP.upack)
+[2022.04.02-13.35.02:445][  0]LogPakFile: OnPakFileMounted2Time == 0.000078
+[2022.04.02-13.35.02:451][  0]LogPakFile: PakFile PrimaryIndexSize=183
+[2022.04.02-13.35.02:451][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.04.02-13.35.02:451][  0]LogPakFile: PakFile FullDirectoryIndexSize=140
+[2022.04.02-13.35.02:451][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_Vehicle.upack' (chunk index -1, root 'root:/') mounted
+[2022.04.02-13.35.02:452][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_Vehicle.upack)
+[2022.04.02-13.35.02:452][  0]LogPakFile: OnPakFileMounted2Time == 0.000064
+[2022.04.02-13.35.02:458][  0]LogPakFile: PakFile PrimaryIndexSize=186
+[2022.04.02-13.35.02:458][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.04.02-13.35.02:458][  0]LogPakFile: PakFile FullDirectoryIndexSize=146
+[2022.04.02-13.35.02:458][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_VehicleAdv.upack' (chunk index -1, root 'root:/') mounted
+[2022.04.02-13.35.02:458][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_VehicleAdv.upack)
+[2022.04.02-13.35.02:458][  0]LogPakFile: OnPakFileMounted2Time == 0.000043
+[2022.04.02-13.35.02:464][  0]LogPakFile: PakFile PrimaryIndexSize=188
+[2022.04.02-13.35.02:464][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.04.02-13.35.02:464][  0]LogPakFile: PakFile FullDirectoryIndexSize=150
+[2022.04.02-13.35.02:464][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_VehicleAdvBP.upack' (chunk index -1, root 'root:/') mounted
+[2022.04.02-13.35.02:464][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_VehicleAdvBP.upack)
+[2022.04.02-13.35.02:464][  0]LogPakFile: OnPakFileMounted2Time == 0.000047
+[2022.04.02-13.35.02:490][  0]LogPakFile: PakFile PrimaryIndexSize=185
+[2022.04.02-13.35.02:490][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.04.02-13.35.02:490][  0]LogPakFile: PakFile FullDirectoryIndexSize=144
+[2022.04.02-13.35.02:490][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_VehicleBP.upack' (chunk index -1, root 'root:/') mounted
+[2022.04.02-13.35.02:490][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_VehicleBP.upack)
+[2022.04.02-13.35.02:490][  0]LogPakFile: OnPakFileMounted2Time == 0.000050
+[2022.04.02-13.35.02:496][  0]LogPakFile: PakFile PrimaryIndexSize=192
+[2022.04.02-13.35.02:496][  0]LogPakFile: PakFile PathHashIndexSize=101
+[2022.04.02-13.35.02:496][  0]LogPakFile: PakFile FullDirectoryIndexSize=158
+[2022.04.02-13.35.02:496][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: PakFile 'C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_VirtualRealityBP.upack' (chunk index -1, root 'root:/') mounted
+[2022.04.02-13.35.02:496][  0]LogShaderLibrary: Display: ShaderCodeLibraryPakFileMountedCallback: pending pak file info (ChunkID:-1 Root:root:/ File:C:/Program Files/Epic Games/UE_4.27/FeaturePacks/TP_VirtualRealityBP.upack)
+[2022.04.02-13.35.02:496][  0]LogPakFile: OnPakFileMounted2Time == 0.000046
+[2022.04.02-13.35.03:315][  0]LogNativeClassHierarchy: Verbose: Native class hierarchy updated for 'AddContentDialog' in 0.0004 seconds. Added 0 classes and 0 folders.
+[2022.04.02-13.35.03:316][  0]LogNativeClassHierarchy: Verbose: Native class hierarchy updated for 'SceneOutliner' in 0.0002 seconds. Added 2 classes and 0 folders.
+[2022.04.02-13.35.03:530][  0]LogSlate: Took 0.107893 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Regular.ttf' (155K)
+[2022.04.02-13.35.03:549][  0]LogSlate: Took 0.018351 seconds to synchronously load lazily loaded font '../../../Engine/Content/Editor/Slate/Fonts/FontAwesome.ttf' (139K)
+[2022.04.02-13.35.03:600][  0]LogSlate: Took 0.039534 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Bold.ttf' (160K)
+[2022.04.02-13.35.04:074][  0]LogRenderer: Reallocating scene render targets to support 1112x516 Format 10 NumSamples 1 (Frame:1).
+[2022.04.02-13.35.04:225][  0]LogSlate: Took 0.066393 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Light.ttf' (167K)
+[2022.04.02-13.35.04:916][  0]LogNativeClassHierarchy: Verbose: Native class hierarchy updated for 'HierarchicalLODOutliner' in 0.0004 seconds. Added 0 classes and 0 folders.
+[2022.04.02-13.35.04:927][  0]LogInput: Warning: Action Jump uses invalid key OculusGo_Left_Trigger_Click.
+[2022.04.02-13.35.04:927][  0]LogInput: Warning: Action ResetVR uses invalid key OculusGo_Left_Trackpad_Click.
+[2022.04.02-13.35.04:927][  0]LogInput: Warning: Use -RemoveInvalidKeys to remove instances of these keys from the action mapping.
+[2022.04.02-13.35.04:927][  0]LogLoad: (Engine Initialization) Total time: 187.11 seconds
+[2022.04.02-13.35.04:927][  0]LogLoad: (Engine Initialization) Total Blueprint compile time: 0.00 seconds
+[2022.04.02-13.35.05:413][  0]LogContentStreaming: Texture pool size now 1000 MB
+[2022.04.02-13.35.05:664][  2]LogAssetRegistry: Asset discovery search completed in 91.9528 seconds
+[2022.04.02-13.35.05:796][  2]LogCollectionManager: Fixed up redirectors for 0 collections in 0.000004 seconds (updated 0 objects)
+[2022.04.02-13.35.06:314][  4]LogSlate: Took 0.000195 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Light.ttf' (167K)
+[2022.04.02-13.35.35:481][728]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/ThirdPersonCPP/Blueprints/ThirdPersonCharacter.ThirdPersonCharacter
+[2022.04.02-13.35.36:726][728]LogNativeClassHierarchy: Verbose: Native class hierarchy updated for 'BlueprintGraph' in 0.0007 seconds. Added 126 classes and 0 folders.
+[2022.04.02-13.35.38:328][728]LogAssetEditorSubsystem: Opening Asset editor for AnimMontage /Game/Ninja_Starter/Animation/Root_Motion/NJA_Cbt_Knock_Dn_Bkwd_Mid_Recover_Montage.NJA_Cbt_Knock_Dn_Bkwd_Mid_Recover_Montage
+[2022.04.02-13.35.38:514][728]LogNativeClassHierarchy: Verbose: Native class hierarchy updated for 'SkeletonEditor' in 0.0003 seconds. Added 1 classes and 2 folders.
+[2022.04.02-13.35.38:550][728]LogTexture: Default maximum texture size for cubemaps generated from long-lat sources has been changed from 512 to unlimited. In order to preserve old behaiour for '/Engine/EditorMaterials/AssetViewer/EpicQuadPanorama_CC+EV1.EpicQuadPanorama_CC+EV1', its maximum texture size has been explicitly set to 512.
+[2022.04.02-13.35.38:885][728]LogTexture: Default maximum texture size for cubemaps generated from long-lat sources has been changed from 512 to unlimited. In order to preserve old behaiour for '/Engine/MapTemplates/Sky/SunsetAmbientCubemap.SunsetAmbientCubemap', its maximum texture size has been explicitly set to 512.
+[2022.04.02-13.35.39:139][728]LogActorComponent: RegisterComponentWithWorld: (/Engine/Transient.World_4:PersistentLevel.AnimationEditorPreviewActor_0.DebugSkelMeshComponent_0) Already registered. Aborting.
+[2022.04.02-13.35.39:181][728]LogNativeClassHierarchy: Verbose: Native class hierarchy updated for 'PinnedCommandList' in 0.0003 seconds. Added 1 classes and 0 folders.
+[2022.04.02-13.35.44:953][122]LogWorld: UWorld::CleanupWorld for World_4, bSessionEnded=true, bCleanupResources=true
+[2022.04.02-13.35.44:953][122]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.04.02-13.35.45:008][122]LogWorld: UWorld::CleanupWorld for World_5, bSessionEnded=true, bCleanupResources=true
+[2022.04.02-13.35.45:008][122]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.04.02-13.35.45:058][122]LogSlate: Took 0.034517 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-BoldCondensed.ttf' (158K)
+[2022.04.02-13.35.50:049][476]LogSlate: Took 0.030185 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/Roboto-Italic.ttf' (157K)
+[2022.04.02-13.39.35:546][721]LogRenderer: Reallocating scene render targets to support 1112x812 Format 10 NumSamples 1 (Frame:1).
+[2022.04.02-13.42.13:216][282]BlueprintLog: New page: Compile ThirdPersonCharacter
+[2022.04.02-13.42.13:343][282]LogUObjectHash: Compacting FUObjectHashTables data took   5.91ms
+[2022.04.02-13.42.15:706][449]LogSavePackage: Moving '../../../../../../Users/natha/Documents/Unreal Projects/MyProject/Saved/ThirdPersonCharacterDD9B10704131CF41A5F095A5E055166D.tmp' to '../../../../../../Users/natha/Documents/Unreal Projects/MyProject/Content/ThirdPersonCPP/Blueprints/ThirdPersonCharacter.uasset'
+[2022.04.02-13.42.15:725][449]AssetCheck: New page: Asset Save: ThirdPersonCharacter
+[2022.04.02-13.42.15:725][449]LogContentValidation: Display: Validating Blueprint /Game/ThirdPersonCPP/Blueprints/ThirdPersonCharacter.ThirdPersonCharacter
+[2022.04.02-13.42.50:949][504]BlueprintLog: New page: Compile ThirdPersonCharacter
+[2022.04.02-13.42.51:035][504]LogUObjectHash: Compacting FUObjectHashTables data took   4.33ms
+[2022.04.02-13.42.53:242][691]LogSavePackage: Moving '../../../../../../Users/natha/Documents/Unreal Projects/MyProject/Saved/ThirdPersonCharacter197C3B1F4A64C8B83AD368835DC8DC42.tmp' to '../../../../../../Users/natha/Documents/Unreal Projects/MyProject/Content/ThirdPersonCPP/Blueprints/ThirdPersonCharacter.uasset'
+[2022.04.02-13.42.53:254][691]AssetCheck: New page: Asset Save: ThirdPersonCharacter
+[2022.04.02-13.42.53:254][691]LogContentValidation: Display: Validating Blueprint /Game/ThirdPersonCPP/Blueprints/ThirdPersonCharacter.ThirdPersonCharacter
+[2022.04.02-13.42.57:745][109]LogTemp: Repeating last play command: Selected Viewport
+[2022.04.02-13.42.57:750][109]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2022.04.02-13.42.57:791][109]PIE: New page: PIE session: ThirdPersonExampleMap (Apr 2, 2022, 3:42:57 AM)
+[2022.04.02-13.42.57:793][109]LogOnline: OSS: Creating online subsystem instance for: NULL
+[2022.04.02-13.42.57:794][109]LogOnline: OSS: TryLoadSubsystemAndSetDefault: Loaded subsystem for module [NULL]
+[2022.04.02-13.42.57:794][109]LogPlayLevel: Creating play world package: /Game/ThirdPersonCPP/Maps/UEDPIE_0_ThirdPersonExampleMap
+[2022.04.02-13.42.57:808][109]LogPlayLevel: PIE: StaticDuplicateObject took: (0.013998s)
+[2022.04.02-13.42.57:810][109]LogAIModule: Creating AISystem for world ThirdPersonExampleMap
+[2022.04.02-13.42.57:810][109]LogPlayLevel: PIE: World Init took: (0.001551s)
+[2022.04.02-13.42.57:810][109]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/ThirdPersonCPP/Maps/ThirdPersonExampleMap.ThirdPersonExampleMap to /Game/ThirdPersonCPP/Maps/UEDPIE_0_ThirdPersonExampleMap.ThirdPersonExampleMap (0.015700s)
+[2022.04.02-13.42.57:849][109]LogUObjectHash: Compacting FUObjectHashTables data took   4.05ms
+[2022.04.02-13.42.57:850][109]LogAudio: Display: Creating Audio Device:                 Id: 2, Scope: Unique, Realtime: True
+[2022.04.02-13.42.57:850][109]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2022.04.02-13.42.57:850][109]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2022.04.02-13.42.57:850][109]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2022.04.02-13.42.57:850][109]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2022.04.02-13.42.57:850][109]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2022.04.02-13.42.57:850][109]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2022.04.02-13.42.57:850][109]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2022.04.02-13.42.57:850][109]LogAudio: Display: AudioDevice MaxSources: 32
+[2022.04.02-13.42.57:851][109]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2022.04.02-13.42.57:851][109]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2022.04.02-13.42.57:851][109]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2022.04.02-13.42.57:851][109]LogAudioMixer: Display: Initializing audio mixer.
+[2022.04.02-13.42.57:855][109]LogAudioMixer: Display: 0: FrontLeft
+[2022.04.02-13.42.57:855][109]LogAudioMixer: Display: 1: FrontRight
+[2022.04.02-13.42.57:863][109]LogAudioMixer: Display: Using Audio Device MAGNAVOX TV (NVIDIA High Definition Audio)
+[2022.04.02-13.42.57:864][109]LogAudioMixer: Display: Initializing Sound Submixes...
+[2022.04.02-13.42.57:864][109]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2022.04.02-13.42.57:864][109]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2022.04.02-13.42.57:864][109]LogAudioMixer: Display: Creating Master Submix 'MasterEQSubmixDefault'
+[2022.04.02-13.42.57:864][109]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called
+[2022.04.02-13.42.57:864][109]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048
+[2022.04.02-13.42.57:865][109]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal()
+[2022.04.02-13.42.57:865][109]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time
+[2022.04.02-13.42.57:865][109]LogInit: FAudioDevice initialized.
+[2022.04.02-13.42.57:865][109]LogAudio: Display: Audio Device (ID: 2) registered with world 'ThirdPersonExampleMap'.
+[2022.04.02-13.42.57:875][109]LogLoad: Game class is 'MyProjectGameMode'
+[2022.04.02-13.42.57:878][109]LogWorld: Bringing World /Game/ThirdPersonCPP/Maps/UEDPIE_0_ThirdPersonExampleMap.ThirdPersonExampleMap up for play (max tick rate 0) at 2022.04.02-08.42.57
+[2022.04.02-13.42.57:892][109]LogWorld: Bringing up level for play took: 0.016693
+[2022.04.02-13.42.57:892][109]LogOnline: OSS: Creating online subsystem instance for: :Context_13
+[2022.04.02-13.42.57:907][109]LogNativeClassHierarchy: Verbose: Native class hierarchy updated for 'MovieSceneCapture' in 0.0004 seconds. Added 20 classes and 0 folders.
+[2022.04.02-13.42.57:908][109]PIE: Server logged in
+[2022.04.02-13.42.57:909][109]PIE: Play in editor total start time 0.16 seconds.
+[2022.04.02-13.43.07:537][206]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2022.04.02-13.43.07:537][206]LogWorld: BeginTearingDown for /Game/ThirdPersonCPP/Maps/UEDPIE_0_ThirdPersonExampleMap
+[2022.04.02-13.43.07:537][206]LogWorld: UWorld::CleanupWorld for ThirdPersonExampleMap, bSessionEnded=true, bCleanupResources=true
+[2022.04.02-13.43.07:538][206]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.04.02-13.43.07:551][206]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2022.04.02-13.43.07:558][206]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.04.02-13.43.07:590][206]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2022.04.02-13.43.07:604][206]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called
+[2022.04.02-13.43.07:606][206]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called
+[2022.04.02-13.43.07:608][206]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2022.04.02-13.43.07:651][206]LogUObjectHash: Compacting FUObjectHashTables data took   5.17ms
+[2022.04.02-13.43.07:673][207]LogPlayLevel: Display: Destroying online subsystem :Context_13
+[2022.04.02-13.45.15:100][958]LogUObjectHash: Compacting FUObjectHashTables data took   4.45ms
+[2022.04.02-13.45.15:162][958]LogSavePackage: Moving '../../../../../../Users/natha/Documents/Unreal Projects/MyProject/Saved/ThirdPersonExampleMap_Auto194421CEB43683BEC70FFBBA052AE60B9.tmp' to '../../../../../../Users/natha/Documents/Unreal Projects/MyProject/Saved/Autosaves/Game/ThirdPersonCPP/Maps/ThirdPersonExampleMap_Auto1.umap'
+[2022.04.02-13.45.15:195][958]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/ThirdPersonCPP/Maps/ThirdPersonExampleMap' took 0.169
+[2022.04.02-13.45.15:195][958]LogFileHelpers: Editor autosave (incl. sublevels & external actors) for all levels took 0.169
+[2022.04.02-14.01.18:119][782]LogUObjectHash: Compacting FUObjectHashTables data took   4.81ms
+[2022.04.02-14.01.18:142][782]LogSavePackage: Moving '../../../../../../Users/natha/Documents/Unreal Projects/MyProject/Saved/ThirdPersonExampleMap_Auto2CFDAA2F843842397AE9E5EBA09757F95.tmp' to '../../../../../../Users/natha/Documents/Unreal Projects/MyProject/Saved/Autosaves/Game/ThirdPersonCPP/Maps/ThirdPersonExampleMap_Auto2.umap'
+[2022.04.02-14.01.18:144][782]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/ThirdPersonCPP/Maps/ThirdPersonExampleMap' took 0.065
+[2022.04.02-14.01.18:144][782]LogFileHelpers: Editor autosave (incl. sublevels & external actors) for all levels took 0.065
+[2022.04.02-14.01.18:144][782]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/ThirdPersonCPP/Blueprints/ThirdPersonCharacter] ([2] browsable assets)...
+[2022.04.02-14.01.18:164][782]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/ThirdPersonCPP/Blueprints/ThirdPersonCharacter.ThirdPersonCharacter]
+[2022.04.02-14.01.18:164][782]OBJ SavePackage: Finished generating thumbnails for package [/Game/ThirdPersonCPP/Blueprints/ThirdPersonCharacter]
+[2022.04.02-14.01.18:226][782]LogSavePackage: Moving '../../../../../../Users/natha/Documents/Unreal Projects/MyProject/Saved/ThirdPersonCharacter_Auto2F4A7029E4E199AF3B9AAB296023FA08A.tmp' to '../../../../../../Users/natha/Documents/Unreal Projects/MyProject/Saved/Autosaves/Game/ThirdPersonCPP/Blueprints/ThirdPersonCharacter_Auto2.uasset'
+[2022.04.02-14.01.18:266][782]LogFileHelpers: Auto-saving content packages took 0.122
+[2022.04.02-14.10.52:656][954]BlueprintLog: New page: Compile ThirdPersonCharacter
+[2022.04.02-14.10.52:751][954]LogUObjectHash: Compacting FUObjectHashTables data took   4.91ms
+[2022.04.02-14.10.53:498][991]LogSavePackage: Moving '../../../../../../Users/natha/Documents/Unreal Projects/MyProject/Saved/ThirdPersonCharacter90BF3EBB46152CE8F064B2A58BAAFF01.tmp' to '../../../../../../Users/natha/Documents/Unreal Projects/MyProject/Content/ThirdPersonCPP/Blueprints/ThirdPersonCharacter.uasset'
+[2022.04.02-14.10.53:514][991]AssetCheck: New page: Asset Save: ThirdPersonCharacter
+[2022.04.02-14.10.53:514][991]LogContentValidation: Display: Validating Blueprint /Game/ThirdPersonCPP/Blueprints/ThirdPersonCharacter.ThirdPersonCharacter
+[2022.04.02-14.10.55:987][221]LogTemp: Repeating last play command: Selected Viewport
+[2022.04.02-14.10.55:992][221]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2022.04.02-14.10.55:993][221]PIE: New page: PIE session: ThirdPersonExampleMap (Apr 2, 2022, 4:10:55 AM)
+[2022.04.02-14.10.56:030][221]LogPlayLevel: Creating play world package: /Game/ThirdPersonCPP/Maps/UEDPIE_0_ThirdPersonExampleMap
+[2022.04.02-14.10.56:041][221]LogPlayLevel: PIE: StaticDuplicateObject took: (0.011209s)
+[2022.04.02-14.10.56:042][221]LogAIModule: Creating AISystem for world ThirdPersonExampleMap
+[2022.04.02-14.10.56:042][221]LogPlayLevel: PIE: World Init took: (0.001354s)
+[2022.04.02-14.10.56:042][221]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/ThirdPersonCPP/Maps/ThirdPersonExampleMap.ThirdPersonExampleMap to /Game/ThirdPersonCPP/Maps/UEDPIE_0_ThirdPersonExampleMap.ThirdPersonExampleMap (0.012752s)
+[2022.04.02-14.10.56:085][221]LogUObjectHash: Compacting FUObjectHashTables data took   4.57ms
+[2022.04.02-14.10.56:086][221]LogAudio: Display: Creating Audio Device:                 Id: 3, Scope: Unique, Realtime: True
+[2022.04.02-14.10.56:086][221]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2022.04.02-14.10.56:086][221]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2022.04.02-14.10.56:086][221]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2022.04.02-14.10.56:086][221]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2022.04.02-14.10.56:086][221]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2022.04.02-14.10.56:086][221]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2022.04.02-14.10.56:086][221]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2022.04.02-14.10.56:086][221]LogAudio: Display: AudioDevice MaxSources: 32
+[2022.04.02-14.10.56:087][221]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2022.04.02-14.10.56:087][221]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2022.04.02-14.10.56:087][221]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2022.04.02-14.10.56:087][221]LogAudioMixer: Display: Initializing audio mixer.
+[2022.04.02-14.10.56:091][221]LogAudioMixer: Display: 0: FrontLeft
+[2022.04.02-14.10.56:091][221]LogAudioMixer: Display: 1: FrontRight
+[2022.04.02-14.10.56:100][221]LogAudioMixer: Display: Using Audio Device MAGNAVOX TV (NVIDIA High Definition Audio)
+[2022.04.02-14.10.56:100][221]LogAudioMixer: Display: Initializing Sound Submixes...
+[2022.04.02-14.10.56:100][221]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2022.04.02-14.10.56:100][221]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2022.04.02-14.10.56:101][221]LogAudioMixer: Display: Creating Master Submix 'MasterEQSubmixDefault'
+[2022.04.02-14.10.56:101][221]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called
+[2022.04.02-14.10.56:101][221]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048
+[2022.04.02-14.10.56:102][221]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal()
+[2022.04.02-14.10.56:102][221]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time
+[2022.04.02-14.10.56:102][221]LogInit: FAudioDevice initialized.
+[2022.04.02-14.10.56:102][221]LogAudio: Display: Audio Device (ID: 3) registered with world 'ThirdPersonExampleMap'.
+[2022.04.02-14.10.56:110][221]LogLoad: Game class is 'MyProjectGameMode'
+[2022.04.02-14.10.56:113][221]LogWorld: Bringing World /Game/ThirdPersonCPP/Maps/UEDPIE_0_ThirdPersonExampleMap.ThirdPersonExampleMap up for play (max tick rate 0) at 2022.04.02-09.10.56
+[2022.04.02-14.10.56:114][221]LogWorld: Bringing up level for play took: 0.003171
+[2022.04.02-14.10.56:114][221]LogOnline: OSS: Creating online subsystem instance for: :Context_15
+[2022.04.02-14.10.56:117][221]PIE: Server logged in
+[2022.04.02-14.10.56:118][221]PIE: Play in editor total start time 0.126 seconds.
+[2022.04.02-14.11.15:411][528]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2022.04.02-14.11.15:411][528]LogWorld: BeginTearingDown for /Game/ThirdPersonCPP/Maps/UEDPIE_0_ThirdPersonExampleMap
+[2022.04.02-14.11.15:411][528]LogWorld: UWorld::CleanupWorld for ThirdPersonExampleMap, bSessionEnded=true, bCleanupResources=true
+[2022.04.02-14.11.15:412][528]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.04.02-14.11.15:424][528]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2022.04.02-14.11.15:430][528]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.04.02-14.11.15:462][528]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2022.04.02-14.11.15:462][528]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called
+[2022.04.02-14.11.15:464][528]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called
+[2022.04.02-14.11.15:466][528]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2022.04.02-14.11.15:470][528]LogUObjectHash: Compacting FUObjectHashTables data took   3.36ms
+[2022.04.02-14.11.15:492][529]LogPlayLevel: Display: Destroying online subsystem :Context_15
+[2022.04.02-14.12.10:718][614]LogPackageName: Error: DoesPackageExist: DoesPackageExist FAILED: '' is not a standard unreal filename or a long path name. Reason: Path should be no less than 4 characters long.
+[2022.04.02-14.12.10:718][614]LogBlueprint: Error: [AssetLog]  (no disk path found): [Compiler] Event AnyDamage  cannot be placed in function graph
+[2022.04.02-14.12.10:718][614]LogPackageName: Error: DoesPackageExist: DoesPackageExist FAILED: '' is not a standard unreal filename or a long path name. Reason: Path should be no less than 4 characters long.
+[2022.04.02-14.12.10:718][614]LogBlueprint: Error: [AssetLog]  (no disk path found): [Compiler] Delay  cannot be placed in function graph
+[2022.04.02-14.12.10:718][614]BlueprintLog: New page: Collapse to Function
+[2022.04.02-14.12.10:718][614]BlueprintLog: Error: Event AnyDamage  cannot be placed in function graph
+[2022.04.02-14.12.10:718][614]BlueprintLog: Error: Delay  cannot be placed in function graph
+[2022.04.02-14.13.52:775][614]LogUObjectHash: Compacting FUObjectHashTables data took   5.12ms
+[2022.04.02-14.13.52:799][614]LogSavePackage: Moving '../../../../../../Users/natha/Documents/Unreal Projects/MyProject/Saved/ThirdPersonExampleMap_Auto38864509946BCC128B55A18ADC994DD80.tmp' to '../../../../../../Users/natha/Documents/Unreal Projects/MyProject/Saved/Autosaves/Game/ThirdPersonCPP/Maps/ThirdPersonExampleMap_Auto3.umap'
+[2022.04.02-14.13.52:801][614]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/ThirdPersonCPP/Maps/ThirdPersonExampleMap' took 0.069
+[2022.04.02-14.13.52:801][614]LogFileHelpers: Editor autosave (incl. sublevels & external actors) for all levels took 0.069
+[2022.04.02-14.13.52:801][614]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/ThirdPersonCPP/Blueprints/ThirdPersonCharacter] ([2] browsable assets)...
+[2022.04.02-14.13.52:814][614]OBJ SavePackage:     Rendered thumbnail for [Blueprint /Game/ThirdPersonCPP/Blueprints/ThirdPersonCharacter.ThirdPersonCharacter]
+[2022.04.02-14.13.52:814][614]OBJ SavePackage: Finished generating thumbnails for package [/Game/ThirdPersonCPP/Blueprints/ThirdPersonCharacter]
+[2022.04.02-14.13.52:880][614]LogSavePackage: Moving '../../../../../../Users/natha/Documents/Unreal Projects/MyProject/Saved/ThirdPersonCharacter_Auto3CC2BE9184152EB1D81F9E9AC6D3528BE.tmp' to '../../../../../../Users/natha/Documents/Unreal Projects/MyProject/Saved/Autosaves/Game/ThirdPersonCPP/Blueprints/ThirdPersonCharacter_Auto3.uasset'
+[2022.04.02-14.13.52:881][614]LogFileHelpers: Auto-saving content packages took 0.080
+[2022.04.02-14.16.18:504][377]BlueprintLog: New page: Compile ThirdPersonCharacter
+[2022.04.02-14.16.18:596][377]LogUObjectHash: Compacting FUObjectHashTables data took   4.80ms
+[2022.04.02-14.16.20:558][510]LogSavePackage: Moving '../../../../../../Users/natha/Documents/Unreal Projects/MyProject/Saved/ThirdPersonCharacterAD4DDA8B4FED8E2819E142922F982344.tmp' to '../../../../../../Users/natha/Documents/Unreal Projects/MyProject/Content/ThirdPersonCPP/Blueprints/ThirdPersonCharacter.uasset'
+[2022.04.02-14.16.20:571][510]AssetCheck: New page: Asset Save: ThirdPersonCharacter
+[2022.04.02-14.16.20:571][510]LogContentValidation: Display: Validating Blueprint /Game/ThirdPersonCPP/Blueprints/ThirdPersonCharacter.ThirdPersonCharacter
+[2022.04.02-14.16.28:653][870]LogTemp: Repeating last play command: Selected Viewport
+[2022.04.02-14.16.28:658][870]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2022.04.02-14.16.28:658][870]PIE: New page: PIE session: ThirdPersonExampleMap (Apr 2, 2022, 4:16:28 AM)
+[2022.04.02-14.16.28:687][870]LogPlayLevel: Creating play world package: /Game/ThirdPersonCPP/Maps/UEDPIE_0_ThirdPersonExampleMap
+[2022.04.02-14.16.28:699][870]LogPlayLevel: PIE: StaticDuplicateObject took: (0.011916s)
+[2022.04.02-14.16.28:700][870]LogAIModule: Creating AISystem for world ThirdPersonExampleMap
+[2022.04.02-14.16.28:701][870]LogPlayLevel: PIE: World Init took: (0.001826s)
+[2022.04.02-14.16.28:701][870]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/ThirdPersonCPP/Maps/ThirdPersonExampleMap.ThirdPersonExampleMap to /Game/ThirdPersonCPP/Maps/UEDPIE_0_ThirdPersonExampleMap.ThirdPersonExampleMap (0.013944s)
+[2022.04.02-14.16.28:743][870]LogUObjectHash: Compacting FUObjectHashTables data took   4.53ms
+[2022.04.02-14.16.28:745][870]LogAudio: Display: Creating Audio Device:                 Id: 4, Scope: Unique, Realtime: True
+[2022.04.02-14.16.28:745][870]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2022.04.02-14.16.28:745][870]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2022.04.02-14.16.28:745][870]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2022.04.02-14.16.28:745][870]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2022.04.02-14.16.28:745][870]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2022.04.02-14.16.28:745][870]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2022.04.02-14.16.28:745][870]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2022.04.02-14.16.28:745][870]LogAudio: Display: AudioDevice MaxSources: 32
+[2022.04.02-14.16.28:745][870]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2022.04.02-14.16.28:745][870]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2022.04.02-14.16.28:745][870]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2022.04.02-14.16.28:745][870]LogAudioMixer: Display: Initializing audio mixer.
+[2022.04.02-14.16.28:749][870]LogAudioMixer: Display: 0: FrontLeft
+[2022.04.02-14.16.28:749][870]LogAudioMixer: Display: 1: FrontRight
+[2022.04.02-14.16.28:759][870]LogAudioMixer: Display: Using Audio Device MAGNAVOX TV (NVIDIA High Definition Audio)
+[2022.04.02-14.16.28:760][870]LogAudioMixer: Display: Initializing Sound Submixes...
+[2022.04.02-14.16.28:760][870]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2022.04.02-14.16.28:760][870]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2022.04.02-14.16.28:760][870]LogAudioMixer: Display: Creating Master Submix 'MasterEQSubmixDefault'
+[2022.04.02-14.16.28:760][870]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called
+[2022.04.02-14.16.28:760][870]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048
+[2022.04.02-14.16.28:762][870]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal()
+[2022.04.02-14.16.28:762][870]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time
+[2022.04.02-14.16.28:762][870]LogInit: FAudioDevice initialized.
+[2022.04.02-14.16.28:762][870]LogAudio: Display: Audio Device (ID: 4) registered with world 'ThirdPersonExampleMap'.
+[2022.04.02-14.16.28:773][870]LogLoad: Game class is 'MyProjectGameMode'
+[2022.04.02-14.16.28:777][870]LogWorld: Bringing World /Game/ThirdPersonCPP/Maps/UEDPIE_0_ThirdPersonExampleMap.ThirdPersonExampleMap up for play (max tick rate 0) at 2022.04.02-09.16.28
+[2022.04.02-14.16.28:777][870]LogWorld: Bringing up level for play took: 0.003886
+[2022.04.02-14.16.28:778][870]LogOnline: OSS: Creating online subsystem instance for: :Context_16
+[2022.04.02-14.16.28:780][870]PIE: Server logged in
+[2022.04.02-14.16.28:781][870]PIE: Play in editor total start time 0.123 seconds.
+[2022.04.02-14.16.38:188][991]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2022.04.02-14.16.38:188][991]LogWorld: BeginTearingDown for /Game/ThirdPersonCPP/Maps/UEDPIE_0_ThirdPersonExampleMap
+[2022.04.02-14.16.38:189][991]LogWorld: UWorld::CleanupWorld for ThirdPersonExampleMap, bSessionEnded=true, bCleanupResources=true
+[2022.04.02-14.16.38:189][991]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.04.02-14.16.38:202][991]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2022.04.02-14.16.38:207][991]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.04.02-14.16.38:239][991]LogAudio: Display: Audio Device unregistered from world 'None'.
+[2022.04.02-14.16.38:239][991]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called
+[2022.04.02-14.16.38:240][991]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called
+[2022.04.02-14.16.38:243][991]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2022.04.02-14.16.38:247][991]LogUObjectHash: Compacting FUObjectHashTables data took   2.95ms
+[2022.04.02-14.16.38:271][992]LogPlayLevel: Display: Destroying online subsystem :Context_16
+[2022.04.02-14.17.27:162][444]LogContentBrowser: Deferred new asset file creation: Enemy_BP1
+[2022.04.02-14.17.27:188][444]LogContentBrowser: Creating deferred item: Enemy_BP1
+[2022.04.02-14.17.35:698][453]LogContentBrowser: Attempting asset rename: Enemy_BP1 -> Alt_Enemy_BP1
+[2022.04.02-14.17.35:765][453]LogUObjectHash: Compacting FUObjectHashTables data took   3.51ms
+[2022.04.02-14.17.35:782][453]LogContentBrowser: End creating deferred item Enemy_BP1
+[2022.04.02-14.17.44:670][252]LogContentBrowser: Attempting asset rename: Alt_Enemy_BP1 -> Alt_Enemy_BP
+[2022.04.02-14.17.44:699][252]LogMetaData: Removing '/Game/ThirdPersonCPP/Blueprints/Alt_Enemy_BP.SKEL_Alt_Enemy_BP_C' ref from Metadata '/Game/ThirdPersonCPP/Blueprints/Alt_Enemy_BP1.PackageMetaData'
+[2022.04.02-14.17.44:699][252]LogMetaData: Removing '/Game/ThirdPersonCPP/Blueprints/Alt_Enemy_BP.Alt_Enemy_BP_C' ref from Metadata '/Game/ThirdPersonCPP/Blueprints/Alt_Enemy_BP1.PackageMetaData'
+[2022.04.02-14.17.44:699][252]LogMetaData: Removing '/Game/ThirdPersonCPP/Blueprints/Alt_Enemy_BP.SKEL_Alt_Enemy_BP_C:ReceiveActorBeginOverlap' ref from Metadata '/Game/ThirdPersonCPP/Blueprints/Alt_Enemy_BP1.PackageMetaData'
+[2022.04.02-14.17.44:699][252]LogMetaData: Removing '/Game/ThirdPersonCPP/Blueprints/Alt_Enemy_BP.SKEL_Alt_Enemy_BP_C:ReceiveTick' ref from Metadata '/Game/ThirdPersonCPP/Blueprints/Alt_Enemy_BP1.PackageMetaData'
+[2022.04.02-14.17.44:699][252]LogMetaData: Removing '/Game/ThirdPersonCPP/Blueprints/Alt_Enemy_BP.SKEL_Alt_Enemy_BP_C:ReceiveAnyDamage' ref from Metadata '/Game/ThirdPersonCPP/Blueprints/Alt_Enemy_BP1.PackageMetaData'
+[2022.04.02-14.17.44:699][252]LogMetaData: Removing '/Game/ThirdPersonCPP/Blueprints/Alt_Enemy_BP.SKEL_Alt_Enemy_BP_C:ReceiveBeginPlay' ref from Metadata '/Game/ThirdPersonCPP/Blueprints/Alt_Enemy_BP1.PackageMetaData'
+[2022.04.02-14.17.44:699][252]LogMetaData: Removing '/Game/ThirdPersonCPP/Blueprints/Alt_Enemy_BP.SKEL_Alt_Enemy_BP_C:Die' ref from Metadata '/Game/ThirdPersonCPP/Blueprints/Alt_Enemy_BP1.PackageMetaData'
+[2022.04.02-14.17.44:699][252]LogMetaData: Removing '/Game/ThirdPersonCPP/Blueprints/Alt_Enemy_BP.SKEL_Alt_Enemy_BP_C:UserConstructionScript' ref from Metadata '/Game/ThirdPersonCPP/Blueprints/Alt_Enemy_BP1.PackageMetaData'
+[2022.04.02-14.17.44:699][252]LogMetaData: Removing '/Game/ThirdPersonCPP/Blueprints/Alt_Enemy_BP.Alt_Enemy_BP_C:ReceiveBeginPlay' ref from Metadata '/Game/ThirdPersonCPP/Blueprints/Alt_Enemy_BP1.PackageMetaData'
+[2022.04.02-14.17.44:699][252]LogMetaData: Removing '/Game/ThirdPersonCPP/Blueprints/Alt_Enemy_BP.Alt_Enemy_BP_C:ReceiveAnyDamage' ref from Metadata '/Game/ThirdPersonCPP/Blueprints/Alt_Enemy_BP1.PackageMetaData'
+[2022.04.02-14.17.44:825][252]LogSavePackage: Moving '../../../../../../Users/natha/Documents/Unreal Projects/MyProject/Saved/Alt_Enemy_BPAA7034BE4F018F6DF2AB2990D39235E9.tmp' to '../../../../../../Users/natha/Documents/Unreal Projects/MyProject/Content/ThirdPersonCPP/Blueprints/Alt_Enemy_BP.uasset'
+[2022.04.02-14.17.44:982][252]LogUObjectHash: Compacting FUObjectHashTables data took   3.75ms
+[2022.04.02-14.17.45:022][252]LogUObjectHash: Compacting FUObjectHashTables data took   2.44ms
+[2022.04.02-14.17.45:053][252]LogUObjectHash: Compacting FUObjectHashTables data took   0.70ms
+[2022.04.02-14.17.45:180][252]AssetCheck: New page: Asset Save: Alt_Enemy_BP
+[2022.04.02-14.17.45:181][252]LogContentValidation: Display: Validating Blueprint /Game/ThirdPersonCPP/Blueprints/Alt_Enemy_BP.Alt_Enemy_BP
+[2022.04.02-14.18.01:120][854]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/ThirdPersonCPP/Blueprints/Alt_Enemy_BP.Alt_Enemy_BP
+[2022.04.02-14.20.34:754][956]LogMaterial: Display: Material /Game/StarterContent/Props/Materials/M_Frame.M_Frame needed to have new flag set bUsedWithSkeletalMesh !
+[2022.04.02-14.20.34:764][956]LogMaterial: Display: Missing cached shadermap for M_Frame in PCD3D_SM5, Default, SM5 (DDC key hash: C146284C339BFEC3A7A590DEF6A5508A958EF61F), compiling. 
+[2022.04.02-14.20.34:910][956]LogShaderCompilers: Display: Submitted 41 shader compile jobs with 'Low' priority
+[2022.04.02-14.20.34:930][956]LogShaderCompilers: Display: Worker (1/3): shaders left to compile 41
+[2022.04.02-14.20.34:930][956]LogShaderCompilers: Display: Worker (2/3): shaders left to compile 31
+[2022.04.02-14.20.34:930][956]LogShaderCompilers: Display: Worker (3/3): shaders left to compile 21
+[2022.04.02-14.20.34:930][956]LogShaderCompilers: Display: Started 30 'Local' shader compile jobs with 'Low' priority
+[2022.04.02-14.20.52:889][379]LogShaderCompilers: Display: Worker (3/3): shaders left to compile 1
+[2022.04.02-14.20.52:889][379]LogShaderCompilers: Display: Started 1 'Local' shader compile jobs with 'ForceLocal' priority
+[2022.04.02-14.20.52:947][379]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2022.04.02-14.20.52:947][379]LogShaderCompilers: Display: Total job queries 41, among them cache hits 0 (0.00%)
+[2022.04.02-14.20.52:947][379]LogShaderCompilers: Display: Tracking 10 distinct input hashes that result in 9 distinct outputs (90.00%)
+[2022.04.02-14.20.52:947][379]LogShaderCompilers: Display: RAM used: 0.05 MB (0.00 GB) of 819.20 MB (0.80 GB) budget. Usage: 0.01%
+[2022.04.02-14.20.52:947][379]LogShaderCompilers: Display: ================================================
+[2022.04.02-14.20.53:777][436]LogShaderCompilers: Display: Worker (3/3): shaders left to compile 10
+[2022.04.02-14.20.53:777][436]LogShaderCompilers: Display: Started 4 'Local' shader compile jobs with 'Normal' priority
+[2022.04.02-14.20.54:027][455]LogShaderCompilers: Display: Worker (1/3): shaders left to compile 6
+[2022.04.02-14.20.54:027][455]LogShaderCompilers: Display: Started 3 'Local' shader compile jobs with 'Normal' priority
+[2022.04.02-14.20.57:456][716]LogShaderCompilers: Display: Worker (2/3): shaders left to compile 3
+[2022.04.02-14.20.57:456][716]LogShaderCompilers: Display: Started 2 'Local' shader compile jobs with 'Normal' priority
+[2022.04.02-14.20.58:203][773]BlueprintLog: New page: Compile Alt_Enemy_BP
+[2022.04.02-14.20.58:318][773]LogUObjectHash: Compacting FUObjectHashTables data took   6.34ms
+[2022.04.02-14.20.59:150][829]LogShaderCompilers: Display: Worker (1/3): shaders left to compile 1
+[2022.04.02-14.20.59:150][829]LogShaderCompilers: Display: Started 1 'Local' shader compile jobs with 'Normal' priority
+[2022.04.02-14.21.00:978][985]LogSavePackage: Moving '../../../../../../Users/natha/Documents/Unreal Projects/MyProject/Saved/Alt_Enemy_BPB836DA244353999935223C80B1F676F2.tmp' to '../../../../../../Users/natha/Documents/Unreal Projects/MyProject/Content/ThirdPersonCPP/Blueprints/Alt_Enemy_BP.uasset'
+[2022.04.02-14.21.00:993][985]AssetCheck: New page: Asset Save: Alt_Enemy_BP
+[2022.04.02-14.21.00:993][985]LogContentValidation: Display: Validating Blueprint /Game/ThirdPersonCPP/Blueprints/Alt_Enemy_BP.Alt_Enemy_BP
+[2022.04.02-14.23.06:230][797]LogEditorClassViewer: Warning: Class /Engine/Tutorial/InWorldBlueprintEditing/TutorialAssets/IWBE_Blutility.IWBE_Blutility_C has parent /Script/Blutility.PlacedEditorUtilityBase, but this parent is not found. The Class will not be shown in ClassViewer.
+[2022.04.02-14.23.16:487][397]LogSlate: Window 'Common interfaces' being destroyed
+[2022.04.02-14.23.16:493][397]LogBlueprint: Warning: Reparenting blueprint Blueprint /Game/ThirdPersonCPP/Blueprints/Alt_Enemy_BP.Alt_Enemy_BP from MyProjectCharacter to Enemy_BP_C...
+[2022.04.02-14.23.16:494][397]LogBlueprint: Error: [AssetLog] C:\Users\natha\Documents\Unreal Projects\MyProject\Content\ThirdPersonCPP\Blueprints\Alt_Enemy_BP.uasset: [Compiler] Internal Compiler Error: Tried to create a property Is Locked On in scope SKEL_Alt_Enemy_BP_C, but another object (BoolProperty /Game/ThirdPersonCPP/Blueprints/Enemy_BP.SKEL_Enemy_BP_C:Is Locked On) already exists there.
+[2022.04.02-14.23.16:494][397]LogBlueprint: Error: [AssetLog] C:\Users\natha\Documents\Unreal Projects\MyProject\Content\ThirdPersonCPP\Blueprints\Alt_Enemy_BP.uasset: [Compiler] Internal Compiler Error: Tried to create a property health in scope SKEL_Alt_Enemy_BP_C, but another object (FloatProperty /Game/ThirdPersonCPP/Blueprints/Enemy_BP.SKEL_Enemy_BP_C:health) already exists there.
+[2022.04.02-14.23.16:497][397]LogBlueprint: Warning: [AssetLog] C:\Users\natha\Documents\Unreal Projects\MyProject\Content\ThirdPersonCPP\Blueprints\Alt_Enemy_BP.uasset: [Compiler] Found a component variable with a conflicting name (ChildActor) - changed to ChildActor_0.
+[2022.04.02-14.23.16:497][397]LogBlueprint: Warning: [AssetLog] C:\Users\natha\Documents\Unreal Projects\MyProject\Content\ThirdPersonCPP\Blueprints\Alt_Enemy_BP.uasset: [Compiler] Found a component variable with a conflicting name (TargetVisual) - changed to TargetVisual_0.
+[2022.04.02-14.23.16:532][397]BlueprintLog: New page: Compile Alt_Enemy_BP
+[2022.04.02-14.23.16:532][397]LogBlueprint: Warning: [AssetLog] C:\Users\natha\Documents\Unreal Projects\MyProject\Content\ThirdPersonCPP\Blueprints\Alt_Enemy_BP.uasset: [Compiler] Found a member variable with a conflicting name (health) - changed to health_0.
+[2022.04.02-14.23.16:533][397]LogBlueprint: Warning: [AssetLog] C:\Users\natha\Documents\Unreal Projects\MyProject\Content\ThirdPersonCPP\Blueprints\Alt_Enemy_BP.uasset: [Compiler] Found a member variable with a conflicting name (Is Locked On) - changed to Is Locked On_0.
+[2022.04.02-14.23.16:549][397]LogBlueprint: Error: [AssetLog] C:\Users\natha\Documents\Unreal Projects\MyProject\Content\ThirdPersonCPP\Blueprints\Alt_Enemy_BP.uasset: [Compiler] The function name in node  Distance from Player Check  is already used
+[2022.04.02-14.23.16:851][397]LogUObjectHash: Compacting FUObjectHashTables data took   4.67ms
+[2022.04.02-14.23.17:046][397]LogSlate: Took 0.044665 seconds to synchronously load lazily loaded font '../../../Engine/Content/Slate/Fonts/DroidSansMono.ttf' (77K)
+[2022.04.02-14.23.26:282][ 22]BlueprintLog: New page: Compile Alt_Enemy_BP
+[2022.04.02-14.23.26:511][ 22]LogUObjectHash: Compacting FUObjectHashTables data took   4.05ms
+[2022.04.02-14.23.27:845][100]LogSavePackage: Moving '../../../../../../Users/natha/Documents/Unreal Projects/MyProject/Saved/Alt_Enemy_BP838E22BE46F1AA2BDB76F38FCF1B9A21.tmp' to '../../../../../../Users/natha/Documents/Unreal Projects/MyProject/Content/ThirdPersonCPP/Blueprints/Alt_Enemy_BP.uasset'
+[2022.04.02-14.23.27:859][100]AssetCheck: New page: Asset Save: Alt_Enemy_BP
+[2022.04.02-14.23.27:859][100]LogContentValidation: Display: Validating Blueprint /Game/ThirdPersonCPP/Blueprints/Alt_Enemy_BP.Alt_Enemy_BP
+[2022.04.02-14.24.02:901][322]LogUObjectHash: Compacting FUObjectHashTables data took   4.53ms
+[2022.04.02-14.24.02:925][322]LogSavePackage: Moving '../../../../../../Users/natha/Documents/Unreal Projects/MyProject/Saved/ThirdPersonExampleMap_Auto4821B6718487BD9D1229BF39B5DCF6B2E.tmp' to '../../../../../../Users/natha/Documents/Unreal Projects/MyProject/Saved/Autosaves/Game/ThirdPersonCPP/Maps/ThirdPersonExampleMap_Auto4.umap'
+[2022.04.02-14.24.02:927][322]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/ThirdPersonCPP/Maps/ThirdPersonExampleMap' took 0.067
+[2022.04.02-14.24.02:927][322]LogFileHelpers: Editor autosave (incl. sublevels & external actors) for all levels took 0.067
+[2022.04.02-14.24.02:962][322]OBJ SavePackage: Generating thumbnails for [1] asset(s) in package [/Game/StarterContent/Props/Materials/M_Frame] ([1] browsable assets)...
+[2022.04.02-14.24.02:974][322]OBJ SavePackage:     Rendered thumbnail for [Material /Game/StarterContent/Props/Materials/M_Frame.M_Frame]
+[2022.04.02-14.24.02:974][322]OBJ SavePackage: Finished generating thumbnails for package [/Game/StarterContent/Props/Materials/M_Frame]
+[2022.04.02-14.24.02:982][322]LogSavePackage: Moving '../../../../../../Users/natha/Documents/Unreal Projects/MyProject/Saved/M_Frame_Auto445D00A9049861D7D56AA36818B664C21.tmp' to '../../../../../../Users/natha/Documents/Unreal Projects/MyProject/Saved/Autosaves/Game/StarterContent/Props/Materials/M_Frame_Auto4.uasset'
+[2022.04.02-14.24.02:982][322]LogFileHelpers: Auto-saving content packages took 0.056
+[2022.04.02-14.24.15:316][628]LogTemp: Repeating last play command: Selected Viewport
+[2022.04.02-14.24.15:323][628]LogPlayLevel: PlayLevel: No blueprints needed recompiling
+[2022.04.02-14.24.15:324][628]PIE: New page: PIE session: ThirdPersonExampleMap (Apr 2, 2022, 4:24:15 AM)
+[2022.04.02-14.24.15:347][628]LogPlayLevel: Creating play world package: /Game/ThirdPersonCPP/Maps/UEDPIE_0_ThirdPersonExampleMap
+[2022.04.02-14.24.15:359][628]LogPlayLevel: PIE: StaticDuplicateObject took: (0.011948s)
+[2022.04.02-14.24.15:360][628]LogAIModule: Creating AISystem for world ThirdPersonExampleMap
+[2022.04.02-14.24.15:360][628]LogPlayLevel: PIE: World Init took: (0.001252s)
+[2022.04.02-14.24.15:360][628]LogPlayLevel: PIE: Created PIE world by copying editor world from /Game/ThirdPersonCPP/Maps/ThirdPersonExampleMap.ThirdPersonExampleMap to /Game/ThirdPersonCPP/Maps/UEDPIE_0_ThirdPersonExampleMap.ThirdPersonExampleMap (0.013377s)
+[2022.04.02-14.24.15:401][628]LogUObjectHash: Compacting FUObjectHashTables data took   3.19ms
+[2022.04.02-14.24.15:402][628]LogAudio: Display: Creating Audio Device:                 Id: 5, Scope: Unique, Realtime: True
+[2022.04.02-14.24.15:402][628]LogAudioMixer: Display: Audio Mixer Platform Settings:
+[2022.04.02-14.24.15:402][628]LogAudioMixer: Display: 	Sample Rate:						  48000
+[2022.04.02-14.24.15:402][628]LogAudioMixer: Display: 	Callback Buffer Frame Size Requested: 1024
+[2022.04.02-14.24.15:402][628]LogAudioMixer: Display: 	Callback Buffer Frame Size To Use:	  1024
+[2022.04.02-14.24.15:402][628]LogAudioMixer: Display: 	Number of buffers to queue:			  2
+[2022.04.02-14.24.15:402][628]LogAudioMixer: Display: 	Max Channels (voices):				  32
+[2022.04.02-14.24.15:402][628]LogAudioMixer: Display: 	Number of Async Source Workers:		  0
+[2022.04.02-14.24.15:402][628]LogAudio: Display: AudioDevice MaxSources: 32
+[2022.04.02-14.24.15:403][628]LogAudio: Display: Audio Spatialization Plugin: None (built-in).
+[2022.04.02-14.24.15:403][628]LogAudio: Display: Audio Reverb Plugin: None (built-in).
+[2022.04.02-14.24.15:403][628]LogAudio: Display: Audio Occlusion Plugin: None (built-in).
+[2022.04.02-14.24.15:403][628]LogAudioMixer: Display: Initializing audio mixer.
+[2022.04.02-14.24.15:406][628]LogAudioMixer: Display: 0: FrontLeft
+[2022.04.02-14.24.15:406][628]LogAudioMixer: Display: 1: FrontRight
+[2022.04.02-14.24.15:415][628]LogAudioMixer: Display: Using Audio Device MAGNAVOX TV (NVIDIA High Definition Audio)
+[2022.04.02-14.24.15:416][628]LogAudioMixer: Display: Initializing Sound Submixes...
+[2022.04.02-14.24.15:416][628]LogAudioMixer: Display: Creating Master Submix 'MasterSubmixDefault'
+[2022.04.02-14.24.15:416][628]LogAudioMixer: Display: Creating Master Submix 'MasterReverbSubmixDefault'
+[2022.04.02-14.24.15:416][628]LogAudioMixer: Display: Creating Master Submix 'MasterEQSubmixDefault'
+[2022.04.02-14.24.15:416][628]LogAudioMixer: FMixerPlatformXAudio2::StartAudioStream() called
+[2022.04.02-14.24.15:416][628]LogAudioMixer: Display: Output buffers initialized: Frames=1024, Channels=2, Samples=2048
+[2022.04.02-14.24.15:417][628]LogAudioMixer: Display: Starting AudioMixerPlatformInterface::RunInternal()
+[2022.04.02-14.24.15:417][628]LogAudioMixer: Display: FMixerPlatformXAudio2::SubmitBuffer() called for the first time
+[2022.04.02-14.24.15:417][628]LogInit: FAudioDevice initialized.
+[2022.04.02-14.24.15:417][628]LogAudio: Display: Audio Device (ID: 5) registered with world 'ThirdPersonExampleMap'.
+[2022.04.02-14.24.15:428][628]LogLoad: Game class is 'MyProjectGameMode'
+[2022.04.02-14.24.15:432][628]LogWorld: Bringing World /Game/ThirdPersonCPP/Maps/UEDPIE_0_ThirdPersonExampleMap.ThirdPersonExampleMap up for play (max tick rate 0) at 2022.04.02-09.24.15
+[2022.04.02-14.24.15:433][628]LogWorld: Bringing up level for play took: 0.003822
+[2022.04.02-14.24.15:433][628]LogOnline: OSS: Creating online subsystem instance for: :Context_21
+[2022.04.02-14.24.15:436][628]PIE: Server logged in
+[2022.04.02-14.24.15:437][628]PIE: Play in editor total start time 0.115 seconds.
+[2022.04.02-14.24.30:934][477]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2022.04.02-14.24.30:934][477]LogWorld: BeginTearingDown for /Game/ThirdPersonCPP/Maps/UEDPIE_0_ThirdPersonExampleMap
+[2022.04.02-14.24.30:934][477]LogWorld: UWorld::CleanupWorld for ThirdPersonExampleMap, bSessionEnded=true, bCleanupResources=true
+[2022.04.02-14.24.30:935][477]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.04.02-14.24.30:945][477]LogPlayLevel: Display: Shutting down PIE online subsystems
+[2022.04.02-14.24.31:025][477]LogSlate: InvalidateAllWidgets triggered.  All widgets were invalidated
+[2022.04.02-14.24.31:062][477]LogSlate: Updating window title bar state: overlay mode, drag disabled, window buttons hidden, title bar hidden
+[2022.04.02-14.24.31:062][477]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called
+[2022.04.02-14.24.31:063][477]LogAudioMixer: FMixerPlatformXAudio2::StopAudioStream() called
+[2022.04.02-14.24.31:071][477]LogUObjectHash: Compacting FUObjectHashTables data took   3.80ms
+[2022.04.02-14.24.31:130][478]LogPlayLevel: Display: Destroying online subsystem :Context_21
+[2022.04.02-14.25.41:534][986]LogContentBrowser: Deferred new asset file creation: NewMaterial
+[2022.04.02-14.25.41:554][986]LogContentBrowser: Creating deferred item: NewMaterial
+[2022.04.02-14.25.52:203][633]LogContentBrowser: Attempting asset rename: NewMaterial -> Highlighted_M
+[2022.04.02-14.25.52:226][633]LogContentBrowser: End creating deferred item NewMaterial
+[2022.04.02-14.26.11:252][891]LogContentBrowser: Attempting asset rename: Highlighted_M -> Highlight_M
+[2022.04.02-14.26.11:326][891]LogSavePackage: Moving '../../../../../../Users/natha/Documents/Unreal Projects/MyProject/Saved/Highlight_M8EFA6B4B4E8A98EA2B42B69695372A28.tmp' to '../../../../../../Users/natha/Documents/Unreal Projects/MyProject/Content/ThirdPersonCPP/Blueprints/Highlight_M.uasset'
+[2022.04.02-14.26.11:449][891]LogUObjectHash: Compacting FUObjectHashTables data took   3.75ms
+[2022.04.02-14.26.11:495][891]LogUObjectHash: Compacting FUObjectHashTables data took   2.58ms
+[2022.04.02-14.26.11:530][891]LogUObjectHash: Compacting FUObjectHashTables data took   0.76ms
+[2022.04.02-14.26.11:575][891]AssetCheck: New page: Asset Save: Highlight_M
+[2022.04.02-14.26.11:575][891]LogContentValidation: Display: Validating Material /Game/ThirdPersonCPP/Blueprints/Highlight_M.Highlight_M
+[2022.04.02-14.34.18:878][623]LogUObjectHash: Compacting FUObjectHashTables data took   1.05ms
+[2022.04.02-14.34.18:916][623]LogSavePackage: Moving '../../../../../../Users/natha/Documents/Unreal Projects/MyProject/Saved/ThirdPersonExampleMap_Auto55F243BC74E6A7E7FB4F11196FEC2B6DE.tmp' to '../../../../../../Users/natha/Documents/Unreal Projects/MyProject/Saved/Autosaves/Game/ThirdPersonCPP/Maps/ThirdPersonExampleMap_Auto5.umap'
+[2022.04.02-14.34.18:918][623]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/ThirdPersonCPP/Maps/ThirdPersonExampleMap' took 0.081
+[2022.04.02-14.34.18:918][623]LogFileHelpers: Editor autosave (incl. sublevels & external actors) for all levels took 0.081
+[2022.04.02-14.39.41:226][223]LogAssetEditorSubsystem: Opening Asset editor for Material /Game/ThirdPersonCPP/Blueprints/Highlight_M.Highlight_M
+[2022.04.02-14.39.41:243][223]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 65E5F2CB745BF244668604EA38B4B5F8A63C1507), compiling. 
+[2022.04.02-14.39.41:252][223]LogShaderCompilers: Display: Submitted 10 shader compile jobs with 'Normal' priority
+[2022.04.02-14.39.41:486][223]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: AA3D8FE8CA6D1274090B8C2B559F0C342BFFADD0), compiling. 
+[2022.04.02-14.39.41:496][223]MaterialEditorStats: Texture samplers: 0/16
+[2022.04.02-14.39.41:707][224]LogShaderCompilers: Display: Submitted 2 shader compile jobs with 'ForceLocal' priority
+[2022.04.02-14.39.41:707][224]LogShaderCompilers: Display: Submitted 8 shader compile jobs with 'Normal' priority
+[2022.04.02-14.39.41:707][224]LogShaderCompilers: Display: Worker (1/3): shaders left to compile 2
+[2022.04.02-14.39.41:707][224]LogShaderCompilers: Display: Worker (2/3): shaders left to compile 1
+[2022.04.02-14.39.41:707][224]LogShaderCompilers: Display: Worker (3/3): shaders left to compile 8
+[2022.04.02-14.39.41:707][224]LogShaderCompilers: Display: Started 3 'Local' shader compile jobs with 'Normal' priority
+[2022.04.02-14.39.41:707][224]LogShaderCompilers: Display: Started 2 'Local' shader compile jobs with 'ForceLocal' priority
+[2022.04.02-14.39.43:110][308]LogShaderCompilers: Display: Worker (2/3): shaders left to compile 5
+[2022.04.02-14.39.43:110][308]LogShaderCompilers: Display: Started 2 'Local' shader compile jobs with 'Normal' priority
+[2022.04.02-14.39.43:112][308]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2022.04.02-14.39.43:112][308]LogShaderCompilers: Display: Total job queries 62, among them cache hits 1 (1.61%)
+[2022.04.02-14.39.43:112][308]LogShaderCompilers: Display: Tracking 42 distinct input hashes that result in 32 distinct outputs (76.19%)
+[2022.04.02-14.39.43:112][308]LogShaderCompilers: Display: RAM used: 0.19 MB (0.00 GB) of 819.20 MB (0.80 GB) budget. Usage: 0.02%
+[2022.04.02-14.39.43:112][308]LogShaderCompilers: Display: ================================================
+[2022.04.02-14.39.43:608][338]LogShaderCompilers: Display: Worker (1/3): shaders left to compile 3
+[2022.04.02-14.39.43:608][338]LogShaderCompilers: Display: Started 2 'Local' shader compile jobs with 'Normal' priority
+[2022.04.02-14.39.43:628][339]MaterialEditorStats: Texture samplers: 2/16
+[2022.04.02-14.39.46:169][479]LogShaderCompilers: Display: Worker (2/3): shaders left to compile 1
+[2022.04.02-14.39.46:169][479]LogShaderCompilers: Display: Started 1 'Local' shader compile jobs with 'Normal' priority
+[2022.04.02-14.39.48:035][533]MaterialEditorStats: Base pass shader: 117 instructions
+[2022.04.02-14.39.48:035][533]MaterialEditorStats: Base pass shader with Volumetric Lightmap: 191 instructions
+[2022.04.02-14.39.48:035][533]MaterialEditorStats: Base pass vertex shader: 42 instructions
+[2022.04.02-14.39.48:035][533]MaterialEditorStats: Texture samplers: 2/16
+[2022.04.02-14.40.07:548][936]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 6CE182FA184CD2F891ACE94B4E1CE402B9AB2657), compiling. 
+[2022.04.02-14.40.07:556][936]MaterialEditorStats: Texture samplers: 0/16
+[2022.04.02-14.40.07:600][938]MaterialEditorStats: Texture samplers: 2/16
+[2022.04.02-14.40.07:634][939]MaterialEditorStats: Base pass shader: 117 instructions
+[2022.04.02-14.40.07:634][939]MaterialEditorStats: Base pass shader with Volumetric Lightmap: 191 instructions
+[2022.04.02-14.40.07:634][939]MaterialEditorStats: Base pass vertex shader: 42 instructions
+[2022.04.02-14.40.07:634][939]MaterialEditorStats: Texture samplers: 2/16
+[2022.04.02-14.40.12:428][257]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: ED27EDC045E3B971EE37BD59A77C228665F3C872), compiling. 
+[2022.04.02-14.40.12:436][257]MaterialEditorStats: Texture samplers: 0/16
+[2022.04.02-14.40.12:484][259]MaterialEditorStats: Texture samplers: 2/16
+[2022.04.02-14.40.12:504][260]MaterialEditorStats: Base pass shader: 117 instructions
+[2022.04.02-14.40.12:505][260]MaterialEditorStats: Base pass shader with Volumetric Lightmap: 191 instructions
+[2022.04.02-14.40.12:505][260]MaterialEditorStats: Base pass vertex shader: 42 instructions
+[2022.04.02-14.40.12:505][260]MaterialEditorStats: Texture samplers: 2/16
+[2022.04.02-14.40.47:554][108]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 1663A45854C8AA39F6F81B03ACD0686443ECD6FC), compiling. 
+[2022.04.02-14.40.47:562][108]MaterialEditorStats: Texture samplers: 0/16
+[2022.04.02-14.40.47:604][110]MaterialEditorStats: Texture samplers: 2/16
+[2022.04.02-14.40.47:625][111]MaterialEditorStats: Base pass shader: 117 instructions
+[2022.04.02-14.40.47:625][111]MaterialEditorStats: Base pass shader with Volumetric Lightmap: 191 instructions
+[2022.04.02-14.40.47:625][111]MaterialEditorStats: Base pass vertex shader: 42 instructions
+[2022.04.02-14.40.47:625][111]MaterialEditorStats: Texture samplers: 2/16
+[2022.04.02-14.40.49:569][232]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: FFE021E390E514B97FD3CCEED844B7BC1054CF75), compiling. 
+[2022.04.02-14.40.49:578][232]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 78B1C1EBBFA5FCC1F7CDD8A251A1D8DC0962C528), compiling. 
+[2022.04.02-14.40.49:580][232]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 78E1234388132382995C7995F1968BCD6BCA19B7), compiling. 
+[2022.04.02-14.40.49:585][232]MaterialEditorStats: Texture samplers: 0/16
+[2022.04.02-14.40.49:614][233]LogShaderCompilers: Display: Submitted 2 shader compile jobs with 'ForceLocal' priority
+[2022.04.02-14.40.49:631][234]LogShaderCompilers: Display: Worker (1/3): shaders left to compile 2
+[2022.04.02-14.40.49:631][234]LogShaderCompilers: Display: Worker (2/3): shaders left to compile 1
+[2022.04.02-14.40.49:631][234]LogShaderCompilers: Display: Started 2 'Local' shader compile jobs with 'ForceLocal' priority
+[2022.04.02-14.41.00:853][967]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: F8B0D4AF24AEFFA2DD974994FFC7C467FD255100), compiling. 
+[2022.04.02-14.41.04:810][224]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 778359AC2D211E9C02A55254847A23C24B2323A8), compiling. 
+[2022.04.02-14.41.04:812][224]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 07C61FB132AAD418943EAB548CD72A75FE95FD0F), compiling. 
+[2022.04.02-14.41.04:814][224]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: C692617279198F2DF62CD0C3BCEE7B164B3C3E9D), compiling. 
+[2022.04.02-14.41.04:841][225]LogShaderCompilers: Display: Submitted 2 shader compile jobs with 'ForceLocal' priority
+[2022.04.02-14.41.04:841][225]LogShaderCompilers: Display: Worker (1/3): shaders left to compile 2
+[2022.04.02-14.41.04:841][225]LogShaderCompilers: Display: Worker (2/3): shaders left to compile 1
+[2022.04.02-14.41.04:841][225]LogShaderCompilers: Display: Started 2 'Local' shader compile jobs with 'ForceLocal' priority
+[2022.04.02-14.41.46:617][ 65]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 21EB2F577EC9BFD8069B11021021BE0A187A2D66), compiling. 
+[2022.04.02-14.42.10:300][722]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 496859B4B95299D9F90786453F367258314F6835), compiling. 
+[2022.04.02-14.42.13:370][926]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 1F6D46F93D5F24ECD6B6BCA5CFECB5394E2847E2), compiling. 
+[2022.04.02-14.42.29:172][341]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: E01075428C8614CB6878580D01FE7468C6E1BD41), compiling. 
+[2022.04.02-14.42.34:793][707]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: B95FFAB62EA50159DE1BC81EE6BF64C84F29E9EF), compiling. 
+[2022.04.02-14.42.34:796][707]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: CF139359FE0CEF77E3C06111DF722C4651A4F27B), compiling. 
+[2022.04.02-14.42.36:351][809]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: C8778C698F6BF8F3F27FE2FFA69973F4554EA0F3), compiling. 
+[2022.04.02-14.42.36:353][809]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 3EF4081A65775AB0C86DB8E543232114D7975D49), compiling. 
+[2022.04.02-14.42.49:520][139]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: D7B2A7B4077293FBB1E0877819B76763C415E770), compiling. 
+[2022.04.02-14.42.49:540][140]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2022.04.02-14.42.49:540][140]LogShaderCompilers: Display: Total job queries 138, among them cache hits 73 (52.90%)
+[2022.04.02-14.42.49:540][140]LogShaderCompilers: Display: Tracking 55 distinct input hashes that result in 41 distinct outputs (74.55%)
+[2022.04.02-14.42.49:540][140]LogShaderCompilers: Display: RAM used: 0.23 MB (0.00 GB) of 819.20 MB (0.80 GB) budget. Usage: 0.03%
+[2022.04.02-14.42.49:540][140]LogShaderCompilers: Display: ================================================
+[2022.04.02-14.42.52:847][361]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: ECD897A46895A23C2F9F67A0E81348FDD1A2D2C8), compiling. 
+[2022.04.02-14.43.20:649][504]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: AED9607B396B8E1BAB7C92D92FBFDDC715731C47), compiling. 
+[2022.04.02-14.43.20:652][504]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 2FE43FED46D42F2BC6029E4A9F3A51908BBC483E), compiling. 
+[2022.04.02-14.44.00:310][847]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: ADAEE5AAC3C4D86529AF754AF847C0EA4BFE0BE3), compiling. 
+[2022.04.02-14.44.12:105][634]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: E6FA7E859D09E9E6ED5D01DC3B425695988793F9), compiling. 
+[2022.04.02-14.44.12:107][634]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 3087C069111621F343B75973A857AEB23C9EF4EC), compiling. 
+[2022.04.02-14.44.29:973][270]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: D439DE0AE0DCB21F0763D87980FD9F02484A2C43), compiling. 
+[2022.04.02-14.44.39:639][568]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 6F48117A98A1F837536E22F7CAAA51E458EB6B4D), compiling. 
+[2022.04.02-14.44.43:507][823]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 60EFEF4CFB51F6992565872BC6A9F1CCEF4FB695), compiling. 
+[2022.04.02-14.44.48:693][158]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 317BCA4CD74A755A2DD76BDD513AFAF9DB852754), compiling. 
+[2022.04.02-14.45.04:597][673]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 04B0746254105B37B5CE5021384B0022CE219617), compiling. 
+[2022.04.02-14.45.24:300][221]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 22C65DC5DF0C69AB84126738FE4544EEEFD9AB21), compiling. 
+[2022.04.02-14.45.27:001][395]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 718F463D4B4F731A68177052576CB00B8BE6C80B), compiling. 
+[2022.04.02-14.45.57:920][920]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 7B434779419D591AC5AEB183C7DC106311204479), compiling. 
+[2022.04.02-14.45.57:953][921]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2022.04.02-14.45.57:953][921]LogShaderCompilers: Display: Total job queries 186, among them cache hits 121 (65.05%)
+[2022.04.02-14.45.57:953][921]LogShaderCompilers: Display: Tracking 55 distinct input hashes that result in 41 distinct outputs (74.55%)
+[2022.04.02-14.45.57:953][921]LogShaderCompilers: Display: RAM used: 0.23 MB (0.00 GB) of 819.20 MB (0.80 GB) budget. Usage: 0.03%
+[2022.04.02-14.45.57:953][921]LogShaderCompilers: Display: ================================================
+[2022.04.02-14.46.13:341][258]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: F049A9B68963FE6E32D1154916055901B35602F1), compiling. 
+[2022.04.02-14.46.13:344][258]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: F2846349A922C919D7AE1968A374D09B04071EF9), compiling. 
+[2022.04.02-14.46.15:985][423]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 36116C2F17D919967C8805A8010EC94A71786B9B), compiling. 
+[2022.04.02-14.46.19:421][639]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 2F549AB6095D8BF8CACFEFAA58C727B7BD6690F3), compiling. 
+[2022.04.02-14.46.29:460][911]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 4B8429E89A5B90BF37ECE0C0F8E2865FC7C572CE), compiling. 
+[2022.04.02-14.46.29:463][911]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: D3F7859C38408391389E4C0D251A5E597E1A77CE), compiling. 
+[2022.04.02-14.46.30:915][  3]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 06D4E720E5602A2ABFB73BE258511FF7F2070514), compiling. 
+[2022.04.02-14.46.30:917][  3]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 7DC8B08070A2A5FB31167132841EC616BCC9D13F), compiling. 
+[2022.04.02-14.46.38:664][327]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 64FB361E0257F44A90079BDBA42B163EB1A866DA), compiling. 
+[2022.04.02-14.46.41:142][481]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 7C90519DB458D97753AB1EDBED12F9B6EBD255C9), compiling. 
+[2022.04.02-14.46.57:887][163]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: AC3CB914A6D1BA21A6BA7CE18881392B22441B3C), compiling. 
+[2022.04.02-14.46.57:889][163]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: DBB80A347464D5CDF8BD7B46F9EBEF4F06E8B680), compiling. 
+[2022.04.02-14.47.18:755][201]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 985AEF0F6D5DE7BBD94595CA9840B0E3FD8C08D9), compiling. 
+[2022.04.02-14.47.30:250][930]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 944E993A4B32B31DEBE282F0E65FCB7F4C861709), compiling. 
+[2022.04.02-14.47.30:253][930]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 287B38B10E4316305173E936F3385301EC57C7A5), compiling. 
+[2022.04.02-14.47.55:379][500]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: FFD62EA748E45A6FB616A99D489B5B03EE88EBFD), compiling. 
+[2022.04.02-14.47.55:382][500]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: DD1571F593417737816F02C2ADB77DA650CA6F68), compiling. 
+[2022.04.02-14.48.03:320][982]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 180A49DD8116D00B83D329BAD38CCD53B5EDFD89), compiling. 
+[2022.04.02-14.48.19:791][539]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 1EE644882E737927851FB84DA61D4E19BF7A573F), compiling. 
+[2022.04.02-14.48.21:482][642]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 0481E59BCE641BE61725AE936F91C5BF5C44E649), compiling. 
+[2022.04.02-14.48.24:277][819]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: C8DF3CD88F670F7694D429842054EB7619D78869), compiling. 
+[2022.04.02-14.48.28:484][ 80]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 640DC2F1BF8D278D3BE71A042F85010314BDCE57), compiling. 
+[2022.04.02-14.48.30:420][198]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: AF59980760A4FCC6AC4F21C93E4C30F817CA98FF), compiling. 
+[2022.04.02-14.48.43:862][606]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: CD418E853F0BC5F0976F79CD859B855767CDC300), compiling. 
+[2022.04.02-14.48.44:505][641]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: B02A3029A9104752EAE5F42E1AEEF96F9250A4CD), compiling. 
+[2022.04.02-14.48.57:110][968]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: E0583A12548348F2E8335126553719941AC5D555), compiling. 
+[2022.04.02-14.49.09:275][523]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: FC35B41617EF30133848E42A3CCE344F78F9586C), compiling. 
+[2022.04.02-14.49.09:316][524]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2022.04.02-14.49.09:316][524]LogShaderCompilers: Display: Total job queries 270, among them cache hits 205 (75.93%)
+[2022.04.02-14.49.09:317][524]LogShaderCompilers: Display: Tracking 55 distinct input hashes that result in 41 distinct outputs (74.55%)
+[2022.04.02-14.49.09:317][524]LogShaderCompilers: Display: RAM used: 0.23 MB (0.00 GB) of 819.20 MB (0.80 GB) budget. Usage: 0.03%
+[2022.04.02-14.49.09:317][524]LogShaderCompilers: Display: ================================================
+[2022.04.02-14.49.13:151][760]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 12D67740E03C8129B6888993712859BDB2D2B818), compiling. 
+[2022.04.02-14.49.16:746][985]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 5F52DF28FEE9EF351F50620D1658A3D32C9E4878), compiling. 
+[2022.04.02-14.49.55:103][861]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 90EFB47BBDF1972C3EE830020DE46D5B78E6203B), compiling. 
+[2022.04.02-14.49.57:203][983]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: FFC09B3287D480D97A87DC56253256C66474D283), compiling. 
+[2022.04.02-14.50.08:584][192]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 9DA75485D6BF9FE5483C395F9D485D1B5B2E6F7F), compiling. 
+[2022.04.02-14.50.12:160][410]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 49C902394C6DAD9DE7BFD5EB8A6172859CBC72C2), compiling. 
+[2022.04.02-14.50.51:453][726]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 610882807F349CFCF73E31D8BEB49332EB0EBA94), compiling. 
+[2022.04.02-14.51.27:474][184]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 61131B8C7C9408686EE6BB141D07516965123EAE), compiling. 
+[2022.04.02-14.51.29:768][323]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: CF35B4C8815B1A60040B4CF50B2788AB42736534), compiling. 
+[2022.04.02-14.51.29:771][323]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 7485762298AF4C744DC455226526FDE24124FD50), compiling. 
+[2022.04.02-14.52.52:651][855]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 3C91791FD310F421F82F7CFAEA4A05FEE0160BBF), compiling. 
+[2022.04.02-14.52.52:675][856]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2022.04.02-14.52.52:675][856]LogShaderCompilers: Display: Total job queries 310, among them cache hits 245 (79.03%)
+[2022.04.02-14.52.52:675][856]LogShaderCompilers: Display: Tracking 55 distinct input hashes that result in 41 distinct outputs (74.55%)
+[2022.04.02-14.52.52:675][856]LogShaderCompilers: Display: RAM used: 0.23 MB (0.00 GB) of 819.20 MB (0.80 GB) budget. Usage: 0.03%
+[2022.04.02-14.52.52:675][856]LogShaderCompilers: Display: ================================================
+[2022.04.02-14.53.07:112][402]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: AA5AC5517275C21DCD6AC050C1F3708344F27687), compiling. 
+[2022.04.02-14.53.08:107][456]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 9EF0D06BE86D3507BE47095238D04112E89308C6), compiling. 
+[2022.04.02-14.53.08:963][505]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: FBC0EEE3A4AC0DF72C344F1C999FEA45810BDA59), compiling. 
+[2022.04.02-14.53.09:638][542]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: BD7534017333B11227EB4A1308488221AF528E47), compiling. 
+[2022.04.02-14.54.14:019][364]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 92863172FDDADF110FE12242EE9EDF3656D9ECCA), compiling. 
+[2022.04.02-14.54.16:205][490]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 56952EF25555D3A66E45472BDC644BD71EF4D71D), compiling. 
+[2022.04.02-14.54.30:959][997]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: DB4CCC1771E06162C39D099170D484D2E00E3A54), compiling. 
+[2022.04.02-14.54.34:157][186]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 6368679877640001B6FC4F62950AB2A4128CDE82), compiling. 
+[2022.04.02-14.54.37:115][361]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 4800F7020B605967DEC570CEC871A8CF27CE231D), compiling. 
+[2022.04.02-14.54.40:670][568]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 303CC72EC4E67E36D1B670A44FEF739C5777430C), compiling. 
+[2022.04.02-14.54.44:510][793]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 5BCC1BA7F6C21AFE9A7422818D39DC0B0222ECF4), compiling. 
+[2022.04.02-14.54.48:754][ 42]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: C09B01F22735E43DECC323AE2D49A650CC8107EE), compiling. 
+[2022.04.02-14.55.14:435][340]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 57C57145C7A302C6A810BA59434F409E47F6A4D4), compiling. 
+[2022.04.02-14.55.14:560][346]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 340C6A8718253BC504281B0583F4DFC6F4152A37), compiling. 
+[2022.04.02-14.55.14:563][346]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 0B7C40043E4E12EC5243E40F61D6399BF8D17BF2), compiling. 
+[2022.04.02-14.55.14:565][346]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 98F6E7AEEA7E56AC6A21BBCC7FDD78EE9B307DBD), compiling. 
+[2022.04.02-14.55.14:568][346]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: D6D2769FC922E0AF2B0753E6666DE6CFEB3D2CE0), compiling. 
+[2022.04.02-14.55.15:887][426]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 5E9D16DD9C0F3FCBCDEE3E129E9AC61A30254DDF), compiling. 
+[2022.04.02-14.55.15:994][431]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: ABB5493E4B9E0C43601F46319CD705724C8E0E31), compiling. 
+[2022.04.02-14.55.15:997][431]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: C70293017D22D5AF793C02BA8DCE05DC7F78EE73), compiling. 
+[2022.04.02-14.55.15:999][431]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 633531767443CAEE1CA1AFE39167268D024EFE06), compiling. 
+[2022.04.02-14.55.16:001][431]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 0C1B5FF69786C0FC93B1339E33A6B4C0A40B230B), compiling. 
+[2022.04.02-14.55.16:403][455]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 38980D58AF93B5D4B12B68EB3F1007B6A680774E), compiling. 
+[2022.04.02-14.55.16:494][459]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: E945493D90AFC8EE022561E5D793F0E25452ADE6), compiling. 
+[2022.04.02-14.55.16:497][459]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: D6723E2EDFA63594BD4EF9E232C10BAA1F1D5910), compiling. 
+[2022.04.02-14.55.16:499][459]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 5911F6233A7BD5BB26F5E0DB6E1A120ECA3E2AD2), compiling. 
+[2022.04.02-14.55.16:502][459]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: CE9CF5CEAC519709581D2584413971442CD1D36F), compiling. 
+[2022.04.02-14.55.16:807][477]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: A2ED6E5B032810D7C658E9CC5974DFFC23880A1E), compiling. 
+[2022.04.02-14.55.16:894][481]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 6B6C8AA10D288E626E97F819EEA9EE004FBC84FD), compiling. 
+[2022.04.02-14.55.16:897][481]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 6A2DBB50BAD8FBC5B6AABFD453FD72F5B6446796), compiling. 
+[2022.04.02-14.55.16:899][481]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 115E3EC64918AEE5A3CE3D4431351E49FDC358C5), compiling. 
+[2022.04.02-14.55.16:902][481]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 88708285C36A120946D048D9FEDBE270179F5B89), compiling. 
+[2022.04.02-14.55.17:690][526]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: C456C37C379548566B9D86D61D48670EF105254F), compiling. 
+[2022.04.02-14.55.21:256][735]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 5AA1F37B41FA607127583DB3368977C4255E09CB), compiling. 
+[2022.04.02-14.55.23:174][841]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 562D3F894B671E18B684B3544C2FDF5962239C4F), compiling. 
+[2022.04.02-14.55.24:566][919]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 6CD0A7EFCCBAC76F5B66C473B1975A50F3CA9F75), compiling. 
+[2022.04.02-14.55.30:155][242]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: DDE2053814B736F1759B18CFE412A58570B7EF9A), compiling. 
+[2022.04.02-14.55.35:515][559]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 8B256C11D201F2C5206D283524B73F20828AF454), compiling. 
+[2022.04.02-14.55.35:517][559]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 4B81ADF0D8E14D1373D68794AD2C36DE7BBCC774), compiling. 
+[2022.04.02-14.55.39:689][805]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 161943427BB70942365FFAB5D617C03F60B844CE), compiling. 
+[2022.04.02-14.55.42:437][965]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 5D75074FEC54CC69D9ABEA3935FDB13E440A5E14), compiling. 
+[2022.04.02-14.55.44:841][104]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 6F1BFAF2D4DCE1B60D2FCF34B71020B761DC4223), compiling. 
+[2022.04.02-14.56.47:949][722]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 1C37C3C0DF71C240570FA3A3B7637814D136039D), compiling. 
+[2022.04.02-14.56.47:990][723]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2022.04.02-14.56.47:990][723]LogShaderCompilers: Display: Total job queries 430, among them cache hits 365 (84.88%)
+[2022.04.02-14.56.47:990][723]LogShaderCompilers: Display: Tracking 55 distinct input hashes that result in 41 distinct outputs (74.55%)
+[2022.04.02-14.56.47:990][723]LogShaderCompilers: Display: RAM used: 0.23 MB (0.00 GB) of 819.20 MB (0.80 GB) budget. Usage: 0.03%
+[2022.04.02-14.56.47:990][723]LogShaderCompilers: Display: ================================================
+[2022.04.02-14.57.12:085][110]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 8776569CCCB18512E9C1BFE9ADFD2929E1C8064E), compiling. 
+[2022.04.02-14.57.20:995][626]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 06F4F4C39BF2372197475463FDC2B966120909F8), compiling. 
+[2022.04.02-14.57.20:998][626]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 357060109F802E7068E5A175CAB46F7530A699D4), compiling. 
+[2022.04.02-14.57.25:568][905]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 9DB24B031C6474ECF0E412EB953C048CB8F6E753), compiling. 
+[2022.04.02-14.57.26:207][941]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 0B23371A988AB244DF87A4C742CF7C678979C47D), compiling. 
+[2022.04.02-14.57.27:123][995]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 1370A668B9723955E8867156EB347DE4D88A5827), compiling. 
+[2022.04.02-14.57.58:607][920]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: D5E3EEA22B5F834197792F01CA30A9C65D2B99CC), compiling. 
+[2022.04.02-14.58.08:763][526]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 442023AC004EF6C971428D2A39004863F326662E), compiling. 
+[2022.04.02-14.58.11:233][672]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 9884C0E09E750BCBC38DBA5F37692320ADBE21E7), compiling. 
+[2022.04.02-14.58.13:463][803]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: C38989AD2425A03ACBC0DDCA3597BC9713020D88), compiling. 
+[2022.04.02-14.58.15:736][937]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: D3A1256D0E5FD363BAA07E6587BE8137B39B57C5), compiling. 
+[2022.04.02-14.59.08:770][945]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 6B6FDD21CF9519302810256DD4165A2AA8F0278C), compiling. 
+[2022.04.02-14.59.13:271][222]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: ED07DEAC8670C8FD7831DE81B365947272D48168), compiling. 
+[2022.04.02-14.59.13:948][261]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: FC9B20DC5856C34C5D3EEDC9C804F9D5A841626A), compiling. 
+[2022.04.02-14.59.14:605][296]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: FDFEDE8F83CE19654DEEB88C2193642DB57ED932), compiling. 
+[2022.04.02-14.59.32:624][255]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: EDDB96C3019202BC07FEC96F259F6FBDB6B67D7B), compiling. 
+[2022.04.02-14.59.35:205][405]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 23582C2AB4D07C071D94558A6F412D48D7510A67), compiling. 
+[2022.04.02-14.59.38:619][610]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 5147980CE3300758B730138DAFDE376AEBFD0C95), compiling. 
+[2022.04.02-14.59.41:731][793]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 75BE923D3D03C71D98B115CE8C7983B09DB71713), compiling. 
+[2022.04.02-15.00.01:793][205]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 010F6B278980AE2F57BFE702337534CBBF7EE989), compiling. 
+[2022.04.02-15.00.01:817][206]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2022.04.02-15.00.01:817][206]LogShaderCompilers: Display: Total job queries 506, among them cache hits 441 (87.15%)
+[2022.04.02-15.00.01:817][206]LogShaderCompilers: Display: Tracking 55 distinct input hashes that result in 41 distinct outputs (74.55%)
+[2022.04.02-15.00.01:817][206]LogShaderCompilers: Display: RAM used: 0.23 MB (0.00 GB) of 819.20 MB (0.80 GB) budget. Usage: 0.03%
+[2022.04.02-15.00.01:817][206]LogShaderCompilers: Display: ================================================
+[2022.04.02-15.00.03:601][308]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 2C2B4548A583961B22C446257D2C2DA6CAB1CAE6), compiling. 
+[2022.04.02-15.00.03:603][308]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 3ACFF87C612C08007588510400C76277BBCB0A3E), compiling. 
+[2022.04.02-15.00.05:324][407]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 9069046E3501357CDC3D44A2BC73C90B6989284F), compiling. 
+[2022.04.02-15.00.06:918][498]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 11EE0E6A8F74CA458B9EB2154EEEA90A01AD99C8), compiling. 
+[2022.04.02-15.00.09:185][628]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: D39F9A0B12068B1DDD3E7B3DE3599ED2D93AB968), compiling. 
+[2022.04.02-15.00.34:643][295]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 252F62FB7059211793345EAF82255A31E1EC9B1D), compiling. 
+[2022.04.02-15.00.35:959][367]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 96EAB7E919E6C7313D52EEA80ABEC9CA57E14A31), compiling. 
+[2022.04.02-15.00.47:346][925]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 12EFCE542E511E66E666CF88FF97AB1E708E2061), compiling. 
+[2022.04.02-15.00.49:563][ 54]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 4D9D2536BC86F47CC48FA9C83A79BCEEF9B1E39D), compiling. 
+[2022.04.02-15.00.51:545][168]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 75D7EB62F97DFE35A8D8937CDB3D5AB10137FA78), compiling. 
+[2022.04.02-15.00.54:111][318]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 4ED93E83D80F26173D9D2A77F381CBF25382B28E), compiling. 
+[2022.04.02-15.01.04:186][575]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 2C851207E371607DBC6C12A2AC4BE77DEA11C265), compiling. 
+[2022.04.02-15.01.08:663][835]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 29633EADB357D201FD7E8CCDCD7008CFCB2F9F02), compiling. 
+[2022.04.02-15.01.11:907][ 19]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: FE48F495F85D9F54C3EE77CC185AA551EA5B1600), compiling. 
+[2022.04.02-15.01.27:507][408]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: D2B696305EE58BC9A2A1FE8ADF02E8EAF2E66AA2), compiling. 
+[2022.04.02-15.01.45:563][431]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 397879A74605282AE5E559C29F877F76E1BFF2EB), compiling. 
+[2022.04.02-15.01.45:567][431]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: EC79FFAA3B68C2A275B657CBDF3D7CC49021DB3B), compiling. 
+[2022.04.02-15.01.48:286][589]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 34B2CB19C588F025B71A1D6C400C95C51AE3029D), compiling. 
+[2022.04.02-15.01.48:289][589]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: C668719554632F23E4ADCB2BE075A11CACB5BBD5), compiling. 
+[2022.04.02-15.02.01:041][992]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 677D1D15579BD6C3E969A9705501CB64B0484BE3), compiling. 
+[2022.04.02-15.02.04:338][181]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: D540E707815425091DAC38650BD1D6779B6CB813), compiling. 
+[2022.04.02-15.02.06:942][328]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 63A22CB42F1ADC45E25ACD4776697F61C98E9704), compiling. 
+[2022.04.02-15.02.35:709][987]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: A7DD34F79E5F16F26F2D905E558D6A423DC56904), compiling. 
+[2022.04.02-15.02.39:499][218]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: F1327310A547CFEC3B11061467CBDAA19F9E9C67), compiling. 
+[2022.04.02-15.02.49:648][681]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: FA281D20711CCAF2A3BAA6263878917202B45C5A), compiling. 
+[2022.04.02-15.03.03:341][106]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 7EE6C8018EF4B3418586CF8A923306B15981119A), compiling. 
+[2022.04.02-15.03.03:364][107]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2022.04.02-15.03.03:364][107]LogShaderCompilers: Display: Total job queries 598, among them cache hits 533 (89.13%)
+[2022.04.02-15.03.03:364][107]LogShaderCompilers: Display: Tracking 55 distinct input hashes that result in 41 distinct outputs (74.55%)
+[2022.04.02-15.03.03:364][107]LogShaderCompilers: Display: RAM used: 0.23 MB (0.00 GB) of 819.20 MB (0.80 GB) budget. Usage: 0.03%
+[2022.04.02-15.03.03:364][107]LogShaderCompilers: Display: ================================================
+[2022.04.02-15.03.31:845][886]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 1835F1FE6162D59B05978FC82BE183BAFF435ABC), compiling. 
+[2022.04.02-15.04.20:361][ 21]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 71CC98BA71169C63319E6B55EB8DD018306A8EC2), compiling. 
+[2022.04.02-15.04.33:051][286]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: D9CA6382ADD835FEE658731F7E36E0AA82683E55), compiling. 
+[2022.04.02-15.04.38:404][604]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 9BF6AD5CFADED72F9489F5630D862AD75106A2BB), compiling. 
+[2022.04.02-15.04.38:408][604]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: F70393F4978058F04FEA4F9FC093961F498E0A20), compiling. 
+[2022.04.02-15.05.30:337][242]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 00CB1F1EDA43ED01AE726F824A9CE68E464E60B3), compiling. 
+[2022.04.02-15.05.30:339][242]LogMaterial: Display: Missing cached shadermap for FMatExpressionPreview MaterialExpressionVectorParameter_0 in PCD3D_SM5, Default, SM5 (DDC key hash: 237F4445C0904DE59BCDB9AF8D077154A679C08D), compiling. 
+[2022.04.02-15.05.30:438][244]LogShaderCompilers: Display: Submitted 2 shader compile jobs with 'ForceLocal' priority
+[2022.04.02-15.05.30:455][245]LogShaderCompilers: Display: Worker (1/3): shaders left to compile 2
+[2022.04.02-15.05.30:455][245]LogShaderCompilers: Display: Worker (2/3): shaders left to compile 1
+[2022.04.02-15.05.30:455][245]LogShaderCompilers: Display: Started 2 'Local' shader compile jobs with 'ForceLocal' priority
+[2022.04.02-15.06.03:576][267]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 84318434297D67AF5488881F7A354639968CA3B8), compiling. 
+[2022.04.02-15.06.03:578][267]LogMaterial: Display: Missing cached shadermap for FMatExpressionPreview MaterialExpressionVectorParameter_0 in PCD3D_SM5, Default, SM5 (DDC key hash: 040E8E3C1ADCD4086AE637A1835BA8299CBE898B), compiling. 
+[2022.04.02-15.06.03:601][268]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2022.04.02-15.06.03:602][268]LogShaderCompilers: Display: Total job queries 626, among them cache hits 559 (89.30%)
+[2022.04.02-15.06.03:602][268]LogShaderCompilers: Display: Tracking 57 distinct input hashes that result in 42 distinct outputs (73.68%)
+[2022.04.02-15.06.03:602][268]LogShaderCompilers: Display: RAM used: 0.24 MB (0.00 GB) of 819.20 MB (0.80 GB) budget. Usage: 0.03%
+[2022.04.02-15.06.03:602][268]LogShaderCompilers: Display: ================================================
+[2022.04.02-15.06.04:846][336]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: D15A5A7A7FA29EE2819D257C66E64C38D71143E4), compiling. 
+[2022.04.02-15.06.04:848][336]LogMaterial: Display: Missing cached shadermap for FMatExpressionPreview MaterialExpressionVectorParameter_0 in PCD3D_SM5, Default, SM5 (DDC key hash: A43EE3C0CD926C70DCA406AF063DF147D233B6BC), compiling. 
+[2022.04.02-15.06.04:850][336]LogSlate: Window 'Color Picker' being destroyed
+[2022.04.02-15.06.27:964][836]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: A26793ED9E01C30AE708423A569D0678FD2BC8FE), compiling. 
+[2022.04.02-15.06.28:152][837]LogMaterial: Display: Missing cached shadermap for Material_0 in PCD3D_SM5, Default, SM5 (DDC key hash: AB51FBC500B83E6B1409235F2B8BE62C02205FAA), compiling. 
+[2022.04.02-15.06.28:189][838]LogShaderCompilers: Display: Submitted 2 shader compile jobs with 'ForceLocal' priority
+[2022.04.02-15.06.28:189][838]LogShaderCompilers: Display: Submitted 4 shader compile jobs with 'Normal' priority
+[2022.04.02-15.06.28:189][838]LogShaderCompilers: Display: Worker (1/3): shaders left to compile 2
+[2022.04.02-15.06.28:189][838]LogShaderCompilers: Display: Worker (2/3): shaders left to compile 1
+[2022.04.02-15.06.28:189][838]LogShaderCompilers: Display: Worker (3/3): shaders left to compile 4
+[2022.04.02-15.06.28:189][838]LogShaderCompilers: Display: Started 2 'Local' shader compile jobs with 'Normal' priority
+[2022.04.02-15.06.28:189][838]LogShaderCompilers: Display: Started 2 'Local' shader compile jobs with 'ForceLocal' priority
+[2022.04.02-15.06.29:764][919]LogShaderCompilers: Display: Worker (3/3): shaders left to compile 2
+[2022.04.02-15.06.29:764][919]LogShaderCompilers: Display: Started 1 'Local' shader compile jobs with 'Normal' priority
+[2022.04.02-15.06.30:348][951]LogShaderCompilers: Display: Worker (3/3): shaders left to compile 1
+[2022.04.02-15.06.30:348][951]LogShaderCompilers: Display: Started 1 'Local' shader compile jobs with 'Normal' priority
+[2022.04.02-15.06.33:639][146]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 7B40D96A5BE1242616A7235B65CD4B9286A4E800), compiling. 
+[2022.04.02-15.06.33:641][146]LogMaterial: Display: Missing cached shadermap for FMatExpressionPreview MaterialExpressionVectorParameter_0 in PCD3D_SM5, Default, SM5 (DDC key hash: 5D6321A28A115CF318C26D5F265E361C2E86726A), compiling. 
+[2022.04.02-15.06.35:424][250]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: CAB71488D012F7880644BC1BBF4CB9C97D4CD3A9), compiling. 
+[2022.04.02-15.06.35:425][250]LogMaterial: Display: Missing cached shadermap for FMatExpressionPreview MaterialExpressionVectorParameter_0 in PCD3D_SM5, Default, SM5 (DDC key hash: A5FBC79C6AB27389CA8D1E9D0899DA2354D0726C), compiling. 
+[2022.04.02-15.06.37:241][354]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 877F626BE7663425D7349480E4BB62E47A026548), compiling. 
+[2022.04.02-15.06.37:243][354]LogMaterial: Display: Missing cached shadermap for FMatExpressionPreview MaterialExpressionVectorParameter_0 in PCD3D_SM5, Default, SM5 (DDC key hash: 148472FE7784888F5FC774C8A2B9E680BB518F66), compiling. 
+[2022.04.02-15.06.38:678][436]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 909D6C0E9B8451B01C44B67073FCD70872ADB378), compiling. 
+[2022.04.02-15.06.38:680][436]LogMaterial: Display: Missing cached shadermap for FMatExpressionPreview MaterialExpressionVectorParameter_0 in PCD3D_SM5, Default, SM5 (DDC key hash: 60AD66BCB56356AB66CFA489BB266EA618290DB1), compiling. 
+[2022.04.02-15.06.48:966][720]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 117CB0AA3FEE4C0A28805C73DA7DB9168B8C50DB), compiling. 
+[2022.04.02-15.06.51:827][880]LogSlate: Window 'Color Picker' being destroyed
+[2022.04.02-15.07.30:710][146]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: EAF23596FD69D1473B06CE86DDE1942874764D29), compiling. 
+[2022.04.02-15.07.50:264][438]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 01C2F042B30FD0B78A8BEA8A9C915895B9898185), compiling. 
+[2022.04.02-15.07.52:328][559]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 2858329171235C5E207D92C8133C77DE2A4F35FA), compiling. 
+[2022.04.02-15.08.15:135][125]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: E9D180194659A8CA732567A08E37751EEB4B5F34), compiling. 
+[2022.04.02-15.08.17:333][255]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 2FF333A20855F904DFF499900FFA582E710C2211), compiling. 
+[2022.04.02-15.08.19:526][370]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 860FA5E6A2B47E098A82A5E8C39BF562DA0FF34B), compiling. 
+[2022.04.02-15.08.19:530][370]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 266C2E86979E6AACFC0BD1E4D4EB756573AC8A50), compiling. 
+[2022.04.02-15.08.50:325][ 21]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 1A5BC4C4BA5D3DCD2EF7BEE17CD4C2C42D3B2CC4), compiling. 
+[2022.04.02-15.08.50:327][ 21]LogMaterial: Display: Missing cached shadermap for FMatExpressionPreview MaterialExpressionVectorParameter_0 in PCD3D_SM5, Default, SM5 (DDC key hash: E0D91E705C0D169D582860B03FD5E68FE39A4D78), compiling. 
+[2022.04.02-15.08.55:167][311]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 8FACE0D60C252CB6BFF06D51B3EE722259CF9301), compiling. 
+[2022.04.02-15.08.57:594][456]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: 54B1FBF5ADB389EF9491F7665B08047B958EBDAE), compiling. 
+[2022.04.02-15.08.57:595][456]LogMaterial: Warning: [AssetLog] /Engine/Transient.Highlight_M (no disk path found): Failed to compile Material for platform PCD3D_SM5, Default Material will be used in game.
+[2022.04.02-15.08.57:595][456]LogMaterial: Display: 	(Node SceneTexture) Coercion failed: Material.VectorExpressions[1].rgb: float3 -> float2
+[2022.04.02-15.08.57:599][456]MaterialEditorStats: Error: [SM5] (Node SceneTexture) Coercion failed: Material.VectorExpressions[1].rgb: float3 -> float2
+[2022.04.02-15.09.06:285][711]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: C5DF36F3448CEE6DB5E816CF78AC9D3C3A14BEEF), compiling. 
+[2022.04.02-15.09.06:289][711]MaterialEditorStats: Texture samplers: 0/16
+[2022.04.02-15.09.06:289][711]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(6)
+[2022.04.02-15.09.06:376][711]LogShaderCompilers: Display: Submitted 2 shader compile jobs with 'ForceLocal' priority
+[2022.04.02-15.09.06:376][711]LogShaderCompilers: Display: Worker (1/3): shaders left to compile 2
+[2022.04.02-15.09.06:376][711]LogShaderCompilers: Display: Worker (2/3): shaders left to compile 1
+[2022.04.02-15.09.06:376][711]LogShaderCompilers: Display: Started 2 'Local' shader compile jobs with 'ForceLocal' priority
+[2022.04.02-15.09.07:027][744]LogShaderCompilers: Display: === FShaderJobCache stats ===
+[2022.04.02-15.09.07:027][744]LogShaderCompilers: Display: Total job queries 708, among them cache hits 633 (89.41%)
+[2022.04.02-15.09.07:027][744]LogShaderCompilers: Display: Tracking 64 distinct input hashes that result in 46 distinct outputs (71.88%)
+[2022.04.02-15.09.07:027][744]LogShaderCompilers: Display: RAM used: 0.24 MB (0.00 GB) of 819.20 MB (0.80 GB) budget. Usage: 0.03%
+[2022.04.02-15.09.07:027][744]LogShaderCompilers: Display: ================================================
+[2022.04.02-15.09.07:347][759]MaterialEditorStats: Texture samplers: 2/16
+[2022.04.02-15.09.07:347][759]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(6)
+[2022.04.02-15.09.36:794][636]LogMaterialEditor: Saving and Compiling material Highlight_M
+[2022.04.02-15.09.37:103][636]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: BCF2B5FD9E538944093AD8BFE9FF7D6E489A2DCC), compiling. 
+[2022.04.02-15.09.37:142][636]LogMaterial: Display: Missing cached shadermap for Highlight_M in PCD3D_SM5, Default, SM5 (DDC key hash: B223CB3266E699FA61A5DC1D974B9BB43BA79985), compiling. 
+[2022.04.02-15.09.37:190][636]LogUObjectHash: Compacting FUObjectHashTables data took   3.72ms
+[2022.04.02-15.09.37:196][636]LogShaderCompilers: Display: Submitted 2 shader compile jobs with 'ForceLocal' priority
+[2022.04.02-15.09.37:649][636]LogShaderCompilers: Display: Worker (1/3): shaders left to compile 2
+[2022.04.02-15.09.37:649][636]LogShaderCompilers: Display: Worker (2/3): shaders left to compile 1
+[2022.04.02-15.09.37:649][636]LogShaderCompilers: Display: Started 2 'Local' shader compile jobs with 'ForceLocal' priority
+[2022.04.02-15.09.37:649][636]LogUObjectHash: Compacting FUObjectHashTables data took   0.76ms
+[2022.04.02-15.09.37:687][636]LogShaderCompilers: Display: Submitted 2 shader compile jobs with 'ForceLocal' priority
+[2022.04.02-15.09.37:695][636]LogShaderCompilers: Display: Submitted 2 shader compile jobs with 'Normal' priority
+[2022.04.02-15.09.37:699][636]LogShaderCompilers: Display: Worker (1/3): shaders left to compile 2
+[2022.04.02-15.09.37:699][636]LogShaderCompilers: Display: Worker (2/3): shaders left to compile 1
+[2022.04.02-15.09.37:699][636]LogShaderCompilers: Display: Worker (3/3): shaders left to compile 2
+[2022.04.02-15.09.37:699][636]LogShaderCompilers: Display: Started 1 'Local' shader compile jobs with 'Normal' priority
+[2022.04.02-15.09.37:699][636]LogShaderCompilers: Display: Started 2 'Local' shader compile jobs with 'ForceLocal' priority
+[2022.04.02-15.09.37:737][636]LogSavePackage: Moving '../../../../../../Users/natha/Documents/Unreal Projects/MyProject/Saved/Highlight_ME20D01E74A455E3B8CB8ADB0B553FCA7.tmp' to '../../../../../../Users/natha/Documents/Unreal Projects/MyProject/Content/ThirdPersonCPP/Blueprints/Highlight_M.uasset'
+[2022.04.02-15.09.37:752][636]AssetCheck: New page: Asset Save: Highlight_M
+[2022.04.02-15.09.37:752][636]LogContentValidation: Display: Validating Material /Game/ThirdPersonCPP/Blueprints/Highlight_M.Highlight_M
+[2022.04.02-15.09.38:568][673]LogShaderCompilers: Display: Worker (2/3): shaders left to compile 1
+[2022.04.02-15.09.38:568][673]LogShaderCompilers: Display: Started 1 'Local' shader compile jobs with 'Normal' priority
+[2022.04.02-15.09.39:056][689]MaterialEditorStats: Base pass shader without light map: 33 instructions
+[2022.04.02-15.09.39:056][689]MaterialEditorStats: Base pass vertex shader: 42 instructions
+[2022.04.02-15.09.39:056][689]MaterialEditorStats: Texture samplers: 2/16
+[2022.04.02-15.09.39:056][689]MaterialEditorStats: Texture Lookups (Est.): VS(0), PS(6)
+[2022.04.02-15.11.43:948][362]LogUObjectHash: Compacting FUObjectHashTables data took   3.74ms
+[2022.04.02-15.11.43:991][362]LogSavePackage: Moving '../../../../../../Users/natha/Documents/Unreal Projects/MyProject/Saved/ThirdPersonExampleMap_Auto61ADF142644918EC9532F3883EBA0305D.tmp' to '../../../../../../Users/natha/Documents/Unreal Projects/MyProject/Saved/Autosaves/Game/ThirdPersonCPP/Maps/ThirdPersonExampleMap_Auto6.umap'
+[2022.04.02-15.11.43:994][362]LogFileHelpers: Editor autosave (incl. external actors) for '/Game/ThirdPersonCPP/Maps/ThirdPersonExampleMap' took 0.089
+[2022.04.02-15.11.43:994][362]LogFileHelpers: Editor autosave (incl. sublevels & external actors) for all levels took 0.089
+[2022.04.02-15.12.15:751][131]LogAssetEditorSubsystem: Opening Asset editor for Blueprint /Game/ThirdPersonCPP/Blueprints/Enemy_BP.Enemy_BP
+[2022.04.02-15.14.31:927][858]BlueprintLog: New page: Compile Enemy_BP
+[2022.04.02-15.14.31:937][858]LogOutputDevice: Warning: 
+
+Script Stack (0 frames):
+
+[2022.04.02-15.14.32:151][858]LogStats: FPlatformStackWalk::StackWalkAndDump -  0.214 s
+[2022.04.02-15.14.32:151][858]LogOutputDevice: Error: === Handled ensure: ===
+[2022.04.02-15.14.32:151][858]LogOutputDevice: Error: 
+[2022.04.02-15.14.32:151][858]LogOutputDevice: Error: Ensure condition failed: !FBlueprintCompileReinstancer::IsReinstClass(OwnerClass) [File:D:/Build/++UE4/Sync/Engine/Source/Editor/UnrealEd/Private/Kismet2/KismetReinstanceUtilities.cpp] [Line: 1763]
+[2022.04.02-15.14.32:151][858]LogOutputDevice: Error: OwnerClass should not be 'REINST_'! This means that a REINST class was parented to another REINST class, causing unwanted recursion!
+[2022.04.02-15.14.32:151][858]LogOutputDevice: Error: Stack: 
+[2022.04.02-15.14.32:151][858]LogOutputDevice: Error: [Callstack] 0x00007ffe79c748c9 UE4Editor-UnrealEd.dll!UnknownFunction []
+[2022.04.02-15.14.32:151][858]LogOutputDevice: Error: [Callstack] 0x00007ffe7948bd78 UE4Editor-UnrealEd.dll!UnknownFunction []
+[2022.04.02-15.14.32:151][858]LogOutputDevice: Error: [Callstack] 0x00007ffe742de3bd UE4Editor-Kismet.dll!UnknownFunction []
+[2022.04.02-15.14.32:151][858]LogOutputDevice: Error: [Callstack] 0x00007ffe742de501 UE4Editor-Kismet.dll!UnknownFunction []
+[2022.04.02-15.14.32:151][858]LogOutputDevice: Error: [Callstack] 0x00007ffe742b4627 UE4Editor-Kismet.dll!UnknownFunction []
+[2022.04.02-15.14.32:151][858]LogOutputDevice: Error: [Callstack] 0x00007ffe7425c02f UE4Editor-Kismet.dll!UnknownFunction []
+[2022.04.02-15.14.32:151][858]LogOutputDevice: Error: [Callstack] 0x00007ffe7425bd71 UE4Editor-Kismet.dll!UnknownFunction []
+[2022.04.02-15.14.32:151][858]LogOutputDevice: Error: [Callstack] 0x00007ffe794600de UE4Editor-UnrealEd.dll!UnknownFunction []
+[2022.04.02-15.14.32:151][858]LogOutputDevice: Error: [Callstack] 0x00007ffe7435ee7c UE4Editor-Kismet.dll!UnknownFunction []
+[2022.04.02-15.14.32:151][858]LogOutputDevice: Error: [Callstack] 0x00007ffe7437ca46 UE4Editor-Kismet.dll!UnknownFunction []
+[2022.04.02-15.14.32:151][858]LogOutputDevice: Error: [Callstack] 0x00007ffe93e0cf28 UE4Editor-Slate.dll!UnknownFunction []
+[2022.04.02-15.14.32:151][858]LogOutputDevice: Error: [Callstack] 0x00007ffe93e32082 UE4Editor-Slate.dll!UnknownFunction []
+[2022.04.02-15.14.32:151][858]LogOutputDevice: Error: [Callstack] 0x00007ffe93e0ca87 UE4Editor-Slate.dll!UnknownFunction []
+[2022.04.02-15.14.32:151][858]LogOutputDevice: Error: [Callstack] 0x00007ffe93eaa6fe UE4Editor-Slate.dll!UnknownFunction []
+[2022.04.02-15.14.32:152][858]LogOutputDevice: Error: [Callstack] 0x00007ffe93ec280e UE4Editor-Slate.dll!UnknownFunction []
+[2022.04.02-15.14.32:152][858]LogOutputDevice: Error: [Callstack] 0x00007ffe93d1421e UE4Editor-Slate.dll!UnknownFunction []
+[2022.04.02-15.14.32:152][858]LogOutputDevice: Error: [Callstack] 0x00007ffe93d8e104 UE4Editor-Slate.dll!UnknownFunction []
+[2022.04.02-15.14.32:152][858]LogOutputDevice: Error: [Callstack] 0x00007ffe93d77097 UE4Editor-Slate.dll!UnknownFunction []
+[2022.04.02-15.14.32:152][858]LogOutputDevice: Error: [Callstack] 0x00007ffe93d69b62 UE4Editor-Slate.dll!UnknownFunction []
+[2022.04.02-15.14.32:152][858]LogOutputDevice: Error: [Callstack] 0x00007ffea9fdc025 UE4Editor-ApplicationCore.dll!UnknownFunction []
+[2022.04.02-15.14.32:152][858]LogOutputDevice: Error: [Callstack] 0x00007ffea9fc92b7 UE4Editor-ApplicationCore.dll!UnknownFunction []
+[2022.04.02-15.14.32:152][858]LogOutputDevice: Error: [Callstack] 0x00007ffea9fde465 UE4Editor-ApplicationCore.dll!UnknownFunction []
+[2022.04.02-15.14.32:152][858]LogOutputDevice: Error: [Callstack] 0x00007ffea9fc4410 UE4Editor-ApplicationCore.dll!UnknownFunction []
+[2022.04.02-15.14.32:152][858]LogOutputDevice: Error: [Callstack] 0x00007ffee364e858 USER32.dll!UnknownFunction []
+[2022.04.02-15.14.32:152][858]LogOutputDevice: Error: [Callstack] 0x00007ffee364e299 USER32.dll!UnknownFunction []
+[2022.04.02-15.14.32:152][858]LogOutputDevice: Error: [Callstack] 0x00007ffea9fdfcd4 UE4Editor-ApplicationCore.dll!UnknownFunction []
+[2022.04.02-15.14.32:152][858]LogOutputDevice: Error: [Callstack] 0x00007ff74da07621 UE4Editor.exe!UnknownFunction []
+[2022.04.02-15.14.32:152][858]LogOutputDevice: Error: [Callstack] 0x00007ff74da20fcc UE4Editor.exe!UnknownFunction []
+[2022.04.02-15.14.32:152][858]LogOutputDevice: Error: [Callstack] 0x00007ff74da210ba UE4Editor.exe!UnknownFunction []
+[2022.04.02-15.14.32:152][858]LogOutputDevice: Error: [Callstack] 0x00007ff74da240dd UE4Editor.exe!UnknownFunction []
+[2022.04.02-15.14.32:152][858]LogOutputDevice: Error: [Callstack] 0x00007ff74da35984 UE4Editor.exe!UnknownFunction []
+[2022.04.02-15.14.32:152][858]LogOutputDevice: Error: [Callstack] 0x00007ff74da3853a UE4Editor.exe!UnknownFunction []
+[2022.04.02-15.14.32:152][858]LogOutputDevice: Error: [Callstack] 0x00007ffee5007034 KERNEL32.DLL!UnknownFunction []
+[2022.04.02-15.14.32:152][858]LogOutputDevice: Error: [Callstack] 0x00007ffee55c2651 ntdll.dll!UnknownFunction []
+[2022.04.02-15.14.32:152][858]LogOutputDevice: Error: 

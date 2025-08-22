@@ -1,0 +1,15 @@
+C:\Users\natha\Documents\Unreal Projects\MyProject(broken)\Intermediate\Build\Win64\UE4\Development\MyProject\Definitions.MyProject.h
+C:\Users\natha\Documents\Unreal Projects\MyProject(broken)\Source\MyProject\MyProjectGameMode.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/GameModeBase.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\Engine/ServerStatReplicator.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4\Inc\Engine\ServerStatReplicator.generated.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4\Inc\Engine\GameModeBase.generated.h
+C:\Users\natha\Documents\Unreal Projects\MyProject(broken)\Intermediate\Build\Win64\UE4\Inc\MyProject\MyProjectGameMode.generated.h
+C:\Users\natha\Documents\Unreal Projects\MyProject(broken)\Source\MyProject\MyProjectCharacter.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/Character.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/CharacterMovementReplication.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4\Inc\Engine\CharacterMovementReplication.generated.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Source\Runtime\Engine\Classes\GameFramework/RootMotionSource.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4\Inc\Engine\RootMotionSource.generated.h
+C:\Program Files\Epic Games\UE_4.27\Engine\Intermediate\Build\Win64\UE4\Inc\Engine\Character.generated.h
+C:\Users\natha\Documents\Unreal Projects\MyProject(broken)\Intermediate\Build\Win64\UE4\Inc\MyProject\MyProjectCharacter.generated.h
